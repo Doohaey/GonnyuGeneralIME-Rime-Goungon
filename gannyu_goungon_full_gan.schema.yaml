@@ -184,6 +184,7 @@ speller:
     - derive/^Ge$/Fir/
     - derive/^Gen$/Fern/
     - derive/^Gen$/Firn/
+    - derive/^Geo$/Fer/
     - derive/^Geo$/Fero/
     - derive/^Geo$/Firo/
     - derive/^Geo$/Fo/
@@ -600,6 +601,9 @@ speller:
     - derive/^Gmêu$/Fmeeu/
     - derive/^Gmêu$/Fmeu/
     - derive/^Gmêu$/Fmou/
+    - derive/^Gng$/Fen/
+    - derive/^Gng$/Fern/
+    - derive/^Gng$/Firn/
     - fuzz/^Gngat$/Fnga/
     - fuzz/^Gngat$/Fngak/
     - derive/^Gngau$/Fngao/
@@ -873,33 +877,10 @@ speller:
     - derive/^Gtêu$/Ftou/
     - fuzz/^Gwat$/Fwa/
     - fuzz/^Gwat$/Fwak/
-    - derive/^Gwen$/Fweirn/
-    - derive/^Gwen$/Fwern/
-    - derive/^Gwen$/Fwirn/
-    - derive/^Gwen$/Fwuirn/
     - derive/^Gweon$/Fweiron/
     - derive/^Gweon$/Fweron/
     - derive/^Gweon$/Fwiron/
     - derive/^Gweon$/Fwuiron/
-    - fuzz/^Gwet$/Fwe/
-    - fuzz/^Gwet$/Fweir/
-    - fuzz/^Gwet$/Fweirk/
-    - fuzz/^Gwet$/Fweirp/
-    - derive/^Gwet$/Fweirt/
-    - fuzz/^Gwet$/Fwek/
-    - fuzz/^Gwet$/Fwep/
-    - fuzz/^Gwet$/Fwer/
-    - fuzz/^Gwet$/Fwerk/
-    - fuzz/^Gwet$/Fwerp/
-    - derive/^Gwet$/Fwert/
-    - fuzz/^Gwet$/Fwir/
-    - fuzz/^Gwet$/Fwirk/
-    - fuzz/^Gwet$/Fwirp/
-    - derive/^Gwet$/Fwirt/
-    - fuzz/^Gwet$/Fwuir/
-    - fuzz/^Gwet$/Fwuirk/
-    - fuzz/^Gwet$/Fwuirp/
-    - derive/^Gwet$/Fwuirt/
     - derive/^Gwi$/Fwei/
     - derive/^Gwi$/Fweiri/
     - derive/^Gwi$/Fweri/
@@ -908,6 +889,8 @@ speller:
     - derive/^Gwi$/Fwuiri/
     - fuzz/^Gwuk$/Fwu/
     - fuzz/^Gwuk$/Fwut/
+    - fuzz/^Gwut$/Fwu/
+    - fuzz/^Gwut$/Fwuk/
     - derive/^Gwêi$/Fweei/
     - derive/^Gwêi$/Fwei/
     - derive/^Gwên$/Fween/
