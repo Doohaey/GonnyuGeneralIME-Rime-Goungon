@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_goungon_old_rel
   name: goungon
-  version: "1.3.3"
+  version: "1.4.1"
 translator:
   dictionary: gannyu_goungon_old_rel
   prism: gannyu_goungon_old_rel
@@ -893,15 +893,37 @@ speller:
     - fuzz/^Gwut$/Fwuk/
     - derive/^Gwêi$/Fweei/
     - derive/^Gwêi$/Fwei/
+    - derive/^Gwêi$/Fweii/
+    - derive/^Gwêi$/Fwerii/
+    - derive/^Gwêi$/Fwirii/
     - derive/^Gwên$/Fween/
+    - derive/^Gwên$/Fwein/
+    - derive/^Gwên$/Fweirin/
     - derive/^Gwên$/Fwen/
+    - derive/^Gwên$/Fwerin/
+    - derive/^Gwên$/Fwirin/
+    - derive/^Gwên$/Fwuirin/
     - fuzz/^Gwêt$/Fwe/
     - fuzz/^Gwêt$/Fwee/
     - fuzz/^Gwêt$/Fweek/
     - derive/^Gwêt$/Fweet/
+    - fuzz/^Gwêt$/Fwei/
+    - fuzz/^Gwêt$/Fweik/
+    - fuzz/^Gwêt$/Fweirik/
+    - derive/^Gwêt$/Fweirit/
+    - derive/^Gwêt$/Fweit/
     - fuzz/^Gwêt$/Fwek/
     - fuzz/^Gwêt$/Fwep/
+    - fuzz/^Gwêt$/Fweri/
+    - fuzz/^Gwêt$/Fwerik/
+    - derive/^Gwêt$/Fwerit/
     - derive/^Gwêt$/Fwet/
+    - fuzz/^Gwêt$/Fwiri/
+    - fuzz/^Gwêt$/Fwirik/
+    - derive/^Gwêt$/Fwirit/
+    - fuzz/^Gwêt$/Fwuiri/
+    - fuzz/^Gwêt$/Fwuirik/
+    - derive/^Gwêt$/Fwuirit/
     - fuzz/^Gwêt$/Fwê/
     - fuzz/^Gwêt$/Fwêk/
     - derive/^Gxiau$/Fxiao/
