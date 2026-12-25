@@ -1,28 +1,78 @@
 schema:
   schema_id: gannyu_goungon_both_norel
   name: goungon
-  version: "1.4.1"
+  version: "1.4.3"
 translator:
   dictionary: gannyu_goungon
   prism: gannyu_goungon
   dictionary_exclude:
+    - "丢掉"
+    - "今天"
+    - "作对"
+    - "再说"
     - "哪个"
+    - "唱反调"
     - "天亮"
     - "太阳"
     - "学校"
+    - "守着"
     - "小孩子"
+    - "开始"
+    - "张开口"
+    - "提上来"
+    - "搀扶"
+    - "放牛"
     - "敲击"
     - "时候"
+    - "明天"
     - "星星"
+    - "昨天"
     - "月亮"
     - "极困"
     - "水银"
+    - "洗涮"
+    - "淋雨"
+    - "爸爸"
     - "猪食"
     - "田埂"
+    - "盯着看"
+    - "答应"
+    - "米汤"
+    - "纠缠"
     - "缠绕"
     - "花萎"
+    - "诱惑"
+    - "读书"
+    - "调头"
     - "那个"
+    - "那些"
+    - "那位"
+    - "那双"
+    - "那场"
+    - "那大"
+    - "那天"
+    - "那就"
+    - "那幅"
+    - "那年"
+    - "那日"
+    - "那时"
+    - "那是"
+    - "那晚"
+    - "那末"
+    - "那条"
+    - "那栋"
+    - "那样"
+    - "那根"
+    - "那次"
+    - "那段"
+    - "那种"
+    - "那般"
+    - "那边"
     - "那里"
+    - "那阵子"
+    - "那马"
+    - "野猫"
+    - "长远"
     - "闪电"
     - "鸟窝"
   user_dict: gannyu_goungon_both_norel
@@ -76,14 +126,12 @@ speller:
     - fuzz/^Gcat$/Fca/
     - fuzz/^Gcat$/Fcak/
     - derive/^Gcau$/Fcao/
+    - derive/^Gce$/Fcer/
+    - derive/^Gce$/Fcir/
     - derive/^Gcei$/Fceri/
     - derive/^Gcei$/Fciri/
     - derive/^Gcen$/Fcern/
     - derive/^Gcen$/Fcirn/
-    - derive/^Gceo$/Fcero/
-    - derive/^Gceo$/Fciro/
-    - derive/^Gceon$/Fceron/
-    - derive/^Gceon$/Fciron/
     - fuzz/^Gcet$/Fce/
     - fuzz/^Gcet$/Fcek/
     - fuzz/^Gcet$/Fcep/
@@ -139,10 +187,6 @@ speller:
     - derive/^Gdei$/Fdiri/
     - derive/^Gden$/Fdern/
     - derive/^Gden$/Fdirn/
-    - derive/^Gdeo$/Fdero/
-    - derive/^Gdeo$/Fdiro/
-    - derive/^Gdeon$/Fderon/
-    - derive/^Gdeon$/Fdiron/
     - fuzz/^Gdet$/Fde/
     - fuzz/^Gdet$/Fdek/
     - fuzz/^Gdet$/Fdep/
@@ -200,16 +244,12 @@ speller:
     - derive/^Gdêu$/Fdeeu/
     - derive/^Gdêu$/Fdeu/
     - derive/^Gdêu$/Fdou/
-    - derive/^Ge$/Fer/
-    - derive/^Ge$/Fir/
     - derive/^Gen$/Fern/
     - derive/^Gen$/Firn/
     - derive/^Geo$/Fer/
     - derive/^Geo$/Fero/
     - derive/^Geo$/Firo/
     - derive/^Geo$/Fo/
-    - derive/^Geon$/Feron/
-    - derive/^Geon$/Firon/
     - fuzz/^Get$/Fe/
     - fuzz/^Get$/Fek/
     - fuzz/^Get$/Fer/
@@ -222,8 +262,6 @@ speller:
     - fuzz/^Gfat$/Ffak/
     - derive/^Gfen$/Ffern/
     - derive/^Gfen$/Ffirn/
-    - derive/^Gfeon$/Fferon/
-    - derive/^Gfeon$/Ffiron/
     - fuzz/^Gfet$/Ffe/
     - fuzz/^Gfet$/Ffek/
     - fuzz/^Gfet$/Ffep/
@@ -322,10 +360,8 @@ speller:
     - derive/^Ghau$/Fhao/
     - derive/^Ghe$/Fher/
     - derive/^Ghe$/Fhir/
-    - derive/^Gheo$/Fhero/
-    - derive/^Gheo$/Fhiro/
-    - derive/^Gheon$/Fheron/
-    - derive/^Gheon$/Fhiron/
+    - derive/^Ghen$/Fhern/
+    - derive/^Ghen$/Fhirn/
     - fuzz/^Ghet$/Fhe/
     - fuzz/^Ghet$/Fhek/
     - fuzz/^Ghet$/Fher/
@@ -511,8 +547,6 @@ speller:
     - derive/^Glen$/Fnen/
     - derive/^Glen$/Fnern/
     - derive/^Glen$/Fnirn/
-    - derive/^Gleon$/Fleron/
-    - derive/^Gleon$/Fliron/
     - fuzz/^Glet$/Fle/
     - fuzz/^Glet$/Flek/
     - fuzz/^Glet$/Flep/
@@ -780,12 +814,12 @@ speller:
     - fuzz/^Gsat$/Fsa/
     - fuzz/^Gsat$/Fsak/
     - derive/^Gsau$/Fsao/
+    - derive/^Gse$/Fser/
+    - derive/^Gse$/Fsir/
     - derive/^Gsei$/Fseri/
     - derive/^Gsei$/Fsiri/
     - derive/^Gsen$/Fsern/
     - derive/^Gsen$/Fsirn/
-    - derive/^Gseo$/Fsero/
-    - derive/^Gseo$/Fsiro/
     - fuzz/^Gset$/Fse/
     - fuzz/^Gset$/Fsek/
     - fuzz/^Gset$/Fsep/
@@ -837,14 +871,12 @@ speller:
     - fuzz/^Gtat$/Fta/
     - fuzz/^Gtat$/Ftak/
     - derive/^Gtau$/Ftao/
+    - derive/^Gte$/Fter/
+    - derive/^Gte$/Ftir/
     - derive/^Gtei$/Fteri/
     - derive/^Gtei$/Ftiri/
     - derive/^Gten$/Ftern/
     - derive/^Gten$/Ftirn/
-    - derive/^Gteo$/Ftero/
-    - derive/^Gteo$/Ftiro/
-    - derive/^Gteon$/Fteron/
-    - derive/^Gteon$/Ftiron/
     - fuzz/^Gtet$/Fte/
     - fuzz/^Gtet$/Ftek/
     - fuzz/^Gtet$/Ftep/
@@ -897,10 +929,6 @@ speller:
     - derive/^Gtêu$/Ftou/
     - fuzz/^Gwat$/Fwa/
     - fuzz/^Gwat$/Fwak/
-    - derive/^Gweon$/Fweiron/
-    - derive/^Gweon$/Fweron/
-    - derive/^Gweon$/Fwiron/
-    - derive/^Gweon$/Fwuiron/
     - derive/^Gwi$/Fwei/
     - derive/^Gwi$/Fweiri/
     - derive/^Gwi$/Fweri/
@@ -1083,10 +1111,6 @@ speller:
     - derive/^Gzei$/Fziri/
     - derive/^Gzen$/Fzern/
     - derive/^Gzen$/Fzirn/
-    - derive/^Gzeo$/Fzero/
-    - derive/^Gzeo$/Fziro/
-    - derive/^Gzeon$/Fzeron/
-    - derive/^Gzeon$/Fziron/
     - fuzz/^Gzet$/Fze/
     - fuzz/^Gzet$/Fzek/
     - fuzz/^Gzet$/Fzep/
@@ -1106,8 +1130,9 @@ speller:
     - derive/^Gzuei$/Fzueri/
     - derive/^Gzuei$/Fzui/
     - derive/^Gzuei$/Fzuiri/
-    - derive/^Gzueon$/Fzueron/
-    - derive/^Gzueon$/Fzuiron/
+    - derive/^Gzuen$/Fzuern/
+    - derive/^Gzuen$/Fzuirn/
+    - derive/^Gzuen$/Fzun/
     - derive/^Gzuon$/Fzuen/
     - derive/^Gzuon$/Fzuern/
     - derive/^Gzuon$/Fzuirn/

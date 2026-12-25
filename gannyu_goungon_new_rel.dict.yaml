@@ -3,7 +3,7 @@
 
 ---
 name: gannyu_goungon_new_rel
-version: "1.4.1"
+version: "1.4.3"
 sort: by_weight
 use_preset_vocabulary: false
 ...
@@ -72,13 +72,13 @@ use_preset_vocabulary: false
 一撮米	yi Gzot Gmi	124623
 一撮米	yi zuo Gmi	124623
 一撮米	yi zuo mi	124623
-一沓纸	Gyit Gdat Gdeo	126035
+一沓纸	Gyit Gdat Gde	126035
 一沓纸	Gyit Gdat zhi	126035
-一沓纸	Gyit da Gdeo	126035
+一沓纸	Gyit da Gde	126035
 一沓纸	Gyit da zhi	126035
-一沓纸	yi Gdat Gdeo	126035
+一沓纸	yi Gdat Gde	126035
 一沓纸	yi Gdat zhi	126035
-一沓纸	yi da Gdeo	126035
+一沓纸	yi da Gde	126035
 一沓纸	yi da zhi	126035
 一点	Gyit Gliên	126018
 一点	Gyit dian	126018
@@ -196,9 +196,9 @@ use_preset_vocabulary: false
 且	qie	200000
 丕	Gpêi	120000
 丕	pi	120000
-世	Gseo	100000
+世	Gse	100000
 世	shi	100000
-世纪	Gseo Gji	122661
+世纪	Gse Gji	122661
 世纪	shi Gji	122661
 世纪	shi ji	122661
 丘	Gqiu	145000
@@ -221,6 +221,10 @@ use_preset_vocabulary: false
 丢失	Gliu shi	123872
 丢失	diu Gset	123872
 丢失	diu shi	123872
+丢掉	Gtiêu Gtiêu	100000
+丢掉	Gtiêu diao	100000
+丢掉	diu Gtiêu	100000
+丢掉	diu diao	100000
 两	Gliong	200000
 两	liang	200000
 两个	Gliong Ggo	125996
@@ -279,25 +283,25 @@ use_preset_vocabulary: false
 为什哩	wei Gset Gli	200000
 为什哩	wei shen Gli	200000
 为什哩	wei shen li	200000
-主	Gzeo	200000
+主	Gze	200000
 主	zhu	200000
 丽	Gli	120000
-举	Gzeo	155000
+举	Gze	155000
 举	ju	155000
 乃	Glai	120000
 乃	nai	120000
 久	Gjiu	200000
 义	Gyi	175000
-之	Gdeo	200000
+之	Gde	200000
 之	zhi	200000
-之乎者也	Gdeo Gfu Gda Gya	122168
-之乎者也	Gdeo Gfu Gda ye	122168
-之乎者也	Gdeo Gfu zhe Gya	122168
-之乎者也	Gdeo Gfu zhe ye	122168
-之乎者也	Gdeo hu Gda Gya	122168
-之乎者也	Gdeo hu Gda ye	122168
-之乎者也	Gdeo hu zhe Gya	122168
-之乎者也	Gdeo hu zhe ye	122168
+之乎者也	Gde Gfu Gda Gya	122168
+之乎者也	Gde Gfu Gda ye	122168
+之乎者也	Gde Gfu zhe Gya	122168
+之乎者也	Gde Gfu zhe ye	122168
+之乎者也	Gde hu Gda Gya	122168
+之乎者也	Gde hu Gda ye	122168
+之乎者也	Gde hu zhe Gya	122168
+之乎者也	Gde hu zhe ye	122168
 之乎者也	zhi Gfu Gda Gya	122168
 之乎者也	zhi Gfu Gda ye	122168
 之乎者也	zhi Gfu zhe Gya	122168
@@ -337,19 +341,19 @@ use_preset_vocabulary: false
 乞	qi	120000
 也	Gya	200000
 也	ye	200000
-也是	Gya Gseo	127338
+也是	Gya Gse	127338
 也是	Gya shi	127338
-也是	ye Gseo	127338
+也是	ye Gse	127338
 也是	ye shi	127338
 习	Gxit	170000
 习	xi	170000
 乡	Gxiong	120000
 乡	xiang	120000
-书	Gheo	200000
+书	Ghe	200000
 书	shu	200000
-书呆子	Gheo Gdai Gzu	123090
-书呆子	Gheo Gdai zi	123090
-书呆子	Gheo Wngoi Gzu	123090
+书呆子	Ghe Gdai Gzu	123090
+书呆子	Ghe Gdai zi	123090
+书呆子	Ghe Wngoi Gzu	123090
 书呆子	shu Gdai Gzu	123090
 书呆子	shu Gdai zi	123090
 书呆子	shu dai zi	123090
@@ -378,7 +382,7 @@ use_preset_vocabulary: false
 于	Geo	100000
 于	yu	100000
 亏	Gkui	125000
-云	Geon	122408
+云	Gen	122408
 云	yun	122408
 互	Gfu	125000
 互	hu	125000
@@ -403,6 +407,7 @@ use_preset_vocabulary: false
 些	Gxiê	200000
 些	xie	200000
 些许	Gxia Gha	122051
+些许	Gxia Ghe	122051
 些许	Gxia xu	122051
 些许	xie Gha	122051
 些许	xie xu	122051
@@ -481,6 +486,9 @@ use_preset_vocabulary: false
 仇	Gxiu	115000
 仇	chou	115000
 今	Gjin	120000
+今天	Gjin Gtiên	100000
+今天	Gjin tian	100000
+今天	jin tian	100000
 今日	Gjin Gnga	200000
 今日	Gjin ri	200000
 今日	jin ri	200000
@@ -497,11 +505,11 @@ use_preset_vocabulary: false
 从容	Gqiung rong	122142
 从容	cong Gyung	122142
 从容	cong rong	122142
-仑	Gleon	110000
+仑	Glen	110000
 仑	lun	110000
 仓	Gcong	155000
 仓	cang	155000
-仕	Gseo	120000
+仕	Gse	120000
 仕	shi	120000
 他	Gta	200000
 仗	Gdong	120000
@@ -594,7 +602,7 @@ use_preset_vocabulary: false
 伢	ya	127145
 伤	Gsong	120000
 伤	shang	120000
-伦	Gleon	120000
+伦	Glen	120000
 伦	lun	120000
 伪	Gwi	134743
 伪	wei	134743
@@ -635,7 +643,7 @@ use_preset_vocabulary: false
 位	Gwi	200000
 位	wei	200000
 低	Gdi	200000
-住	Gceo	200000
+住	Gce	200000
 住	zhu	200000
 佐	Gzok	120000
 佐	zuo	120000
@@ -645,6 +653,7 @@ use_preset_vocabulary: false
 何	Gho	170000
 何	Ghêi	200000
 何	he	200000
+何个	Gho Ggo	123508
 何个	Ghêi Ggo	123508
 何个	Ghêi ge	123508
 何个	he Ggo	123508
@@ -669,6 +678,10 @@ use_preset_vocabulary: false
 作坊	Gzok fang	123293
 作坊	zuo Gfong	123293
 作坊	zuo fang	123293
+作对	Gzok Gdei	100000
+作对	Gzok dui	100000
+作对	zuo Gdei	100000
+作对	zuo dui	100000
 你	Gli	200000
 你	Gn	200000
 你	Gng	119999
@@ -683,7 +696,7 @@ use_preset_vocabulary: false
 侄	Gtet	145000
 侄	zhi	145000
 例	Gli	150000
-侍	Gseo	120000
+侍	Gse	120000
 侍	shi	120000
 供	Ggung	200000
 供	Gjiung	200000
@@ -743,12 +756,12 @@ use_preset_vocabulary: false
 俭	jian	120000
 修	Gxiu	200000
 俯	Gfu	100625
-俱	Gceo	103728
+俱	Gce	103728
 俱	ju	103728
-俱乐部	Gceo Glok Gpu	121200
-俱乐部	Gceo Glok bu	121200
-俱乐部	Gceo le Gpu	121200
-俱乐部	Gceo le bu	121200
+俱乐部	Gce Glok Gpu	121200
+俱乐部	Gce Glok bu	121200
+俱乐部	Gce le Gpu	121200
+俱乐部	Gce le bu	121200
 俱乐部	ju Glok Gpu	121200
 俱乐部	ju Glok bu	121200
 俱乐部	ju le Gpu	121200
@@ -770,9 +783,9 @@ use_preset_vocabulary: false
 倒噍	Gdou jiao	126943
 倒噍	dao Gqiêu	126943
 倒噍	dao jiao	126943
-倒水	Gdou Gheo	125548
+倒水	Gdou Ghe	125548
 倒水	Gdou shui	125548
-倒水	dao Gheo	125548
+倒水	dao Ghe	125548
 倒水	dao shui	125548
 倔	Gjyuot	108890
 倔	jue	108890
@@ -810,9 +823,9 @@ use_preset_vocabulary: false
 做	zuo	200000
 停	Gtin	170000
 停	ting	170000
-停滞	Gtin Gteo	128101
+停滞	Gtin Gte	128101
 停滞	Gtin zhi	128101
-停滞	ting Gteo	128101
+停滞	ting Gte	128101
 停滞	ting zhi	128101
 健	Gxiên	120000
 健	jian	120000
@@ -827,7 +840,7 @@ use_preset_vocabulary: false
 傅	Gfu	120000
 傍	Gpong	103993
 傍	bang	103993
-储	Gceo	200000
+储	Gce	200000
 储	chu	200000
 催	Gcei	145000
 催	cui	145000
@@ -848,7 +861,7 @@ use_preset_vocabulary: false
 儡	Glei	76977
 儿	Geo	160000
 儿	er	160000
-允	Geon	120000
+允	Gen	120000
 允	yun	120000
 元	Gyuon	200000
 元	yuan	200000
@@ -917,7 +930,7 @@ use_preset_vocabulary: false
 其他	Gxi Gta	127285
 其他	qi Gta	127285
 其他	qi ta	127285
-具	Gceo	125000
+具	Gce	125000
 具	ju	125000
 典	Gdiên	180000
 典	dian	180000
@@ -949,6 +962,10 @@ use_preset_vocabulary: false
 册	ce	145000
 再	Gzoi	200000
 再	zai	200000
+再说	Gzoi Gsot	100000
+再说	Gzoi shuo	100000
+再说	zai Gsot	100000
+再说	zai shuo	100000
 冒	Gmou	120000
 冒	mao	120000
 冗	Glung	145000
@@ -960,19 +977,19 @@ use_preset_vocabulary: false
 冗长	rong chang	121568
 写	Gxia	200000
 写	xie	200000
-军	Gzeon	120000
+军	Gzen	120000
 军	jun	120000
-军衔	Gzeon Gxiên	122607
-军衔	Gzeon xian	122607
+军衔	Gzen Gxiên	122607
+军衔	Gzen xian	122607
 军衔	jun Gxiên	122607
 军衔	jun xian	122607
 农	Glung	145000
 农	nong	145000
 冠	Gguên	120000
 冠	guan	120000
-冠军	Gguên Gzeon	129223
+冠军	Gguên Gzen	129223
 冠军	Gguên jun	129223
-冠军	guan Gzeon	129223
+冠军	guan Gzen	129223
 冠军	guan jun	129223
 冤	Gyuon	100164
 冤	yuan	100164
@@ -1010,7 +1027,7 @@ use_preset_vocabulary: false
 净重	Gqin zhong	122345
 净重	jing Gtung	122345
 净重	jing zhong	122345
-准	Gzeon	120000
+准	Gzen	120000
 准	zhun	120000
 凉	Gliong	120000
 凉	liang	120000
@@ -1134,7 +1151,7 @@ use_preset_vocabulary: false
 到	dao	200000
 刴	Gdo	35000
 刴	duo	35000
-制	Gdeo	145000
+制	Gde	145000
 制	zhi	145000
 刷	Gsok	200000
 刷	shua	200000
@@ -1254,10 +1271,10 @@ use_preset_vocabulary: false
 劲	Gjin	120000
 劳	Glou	145000
 劳	lao	145000
-势	Gseo	195000
+势	Gse	195000
 势	shi	195000
-势力	Gseo Glit	122144
-势力	Gseo li	122144
+势力	Gse Glit	122144
+势力	Gse li	122144
 势力	shi Glit	122144
 势力	shi li	122144
 勃	Gbok	120000
@@ -1270,7 +1287,7 @@ use_preset_vocabulary: false
 勉强	Gmiên qiang	120017
 勉强	mian Gxiong	120017
 勉强	mian qiang	120017
-勋	Gheon	120000
+勋	Ghen	120000
 勋	xun	120000
 勒	Glêt	175000
 勒	lei	175000
@@ -1297,7 +1314,7 @@ use_preset_vocabulary: false
 勾当	gou dang	128028
 勿	Gwut	120000
 勿	wu	120000
-匀	Geon	120000
+匀	Gen	120000
 匀	yun	120000
 包	Gbau	200000
 包	bao	200000
@@ -1305,7 +1322,7 @@ use_preset_vocabulary: false
 化	hua	200000
 北	Gbêt	200000
 北	bei	200000
-匙	Gseo	120000
+匙	Gse	120000
 匙	shi	120000
 匠	Gjiong	120000
 匠	Gxiong	120000
@@ -1321,7 +1338,7 @@ use_preset_vocabulary: false
 匪	fei	145000
 匹	Gpit	120000
 匹	pi	120000
-区	Gceo	200000
+区	Gce	200000
 区	qu	200000
 医	Gyi	120000
 匾	Gpiên	120000
@@ -1468,7 +1485,7 @@ use_preset_vocabulary: false
 厦门	Gha men	124079
 厦门	xia Gmin	124079
 厦门	xia men	124079
-厨	Gceo	100000
+厨	Gce	100000
 厨	chu	100000
 厮	Gsu	76777
 厮	si	76777
@@ -1518,13 +1535,13 @@ use_preset_vocabulary: false
 发型	Gfat xing	129411
 发型	fa Gxin	129411
 发型	fa xing	129411
-发头晕	Gfat Ghêu Gweon	125672
+发头晕	Gfat Ghêu Gwun	125672
 发头晕	Gfat Ghêu yun	125672
-发头晕	Gfat tou Gweon	125672
+发头晕	Gfat tou Gwun	125672
 发头晕	Gfat tou yun	125672
-发头晕	fa Ghêu Gweon	125672
+发头晕	fa Ghêu Gwun	125672
 发头晕	fa Ghêu yun	125672
-发头晕	fa tou Gweon	125672
+发头晕	fa tou Gwun	125672
 发头晕	fa tou yun	125672
 发现	Gfat Gxiên	120315
 发现	Gfat xian	120315
@@ -1555,7 +1572,7 @@ use_preset_vocabulary: false
 口	kou	200000
 古	Ggu	100000
 古玩	Ggu Gwan	121429
-句	Gzeo	200000
+句	Gze	200000
 句	ju	200000
 另	Glin	102964
 另	ling	102964
@@ -1569,7 +1586,7 @@ use_preset_vocabulary: false
 叩	Gkiêu	120000
 叩	kou	120000
 只	Gdak	200000
-只	Gdeo	200000
+只	Gde	200000
 只	zhi	200000
 叫	Gjiêu	200000
 叫	jiao	200000
@@ -1640,9 +1657,9 @@ use_preset_vocabulary: false
 吉安	Gjit an	100000
 吉安	ji Gngon	100000
 吉安	ji an	100000
-吉水	Gjit Gheo	100000
+吉水	Gjit Ghe	100000
 吉水	Gjit shui	100000
-吉水	ji Gheo	100000
+吉水	ji Ghe	100000
 吉水	ji shui	100000
 吊	Gdiêu	145000
 吊	Gliêu	145000
@@ -1706,7 +1723,7 @@ use_preset_vocabulary: false
 吓一跳	xia yi tiao	120127
 吕	Gli	120000
 吕	lv	120000
-君	Gzeon	120000
+君	Gzen	120000
 君	jun	120000
 吝	Glin	102803
 吝啬	Glin Gsêt	121131
@@ -1735,14 +1752,14 @@ use_preset_vocabulary: false
 吸	Gjit	120000
 吸	Gxit	120000
 吸	xi	120000
-吸住	Gjit Gceo	124001
+吸住	Gjit Gce	124001
 吸住	Gjit zhu	124001
-吸住	xi Gceo	124001
+吸住	xi Gce	124001
 吸住	xi zhu	124001
-吹	Gceo	120000
+吹	Gce	120000
 吹	chui	120000
-吹捧	Gceo Gpung	121495
-吹捧	Gceo peng	121495
+吹捧	Gce Gpung	121495
+吹捧	Gce peng	121495
 吹捧	chui Gpung	121495
 吹捧	chui peng	121495
 吻	Gwun	145000
@@ -1848,11 +1865,10 @@ use_preset_vocabulary: false
 哥	Ggo	145000
 哥	ge	145000
 哩	Gli	200000
-哪	Ghêi	200000
 哪	Gla	200000
 哪	na	200000
-哪个	Ghêi Ggo	123508
-哪个	Ghêi ge	123508
+哪个	Gla Ggo	123508
+哪个	Gla ge	123508
 哪个	na Ggo	123508
 哪个	na ge	123508
 哭	Gkuk	145000
@@ -1863,7 +1879,7 @@ use_preset_vocabulary: false
 哽	geng	90000
 唆	Gso	115000
 唆	suo	115000
-唇	Gceon	130000
+唇	Gcen	130000
 唇	chun	130000
 唐	Gtong	120000
 唐	tang	120000
@@ -1881,6 +1897,11 @@ use_preset_vocabulary: false
 唯	wei	105512
 唱	Gtong	120000
 唱	chang	120000
+唱反调	Gtong Gfan Gtiêu	100000
+唱反调	Gtong Gfan diao	100000
+唱反调	chang Gfan Gtiêu	100000
+唱反调	chang Gfan diao	100000
+唱反调	chang fan diao	100000
 唾	Gto	103590
 唾	tuo	103590
 唾沫	Gto Gmêt	127898
@@ -1952,7 +1973,7 @@ use_preset_vocabulary: false
 喷	Gpen	170000
 喷	Gpung	170000
 喷	pen	170000
-喷水	Gpen Gheo	125978
+喷水	Gpen Ghe	125978
 喷水	Gpen shui	125978
 喷水	pen shui	125978
 喷香	Gpung Gxiong	128010
@@ -1969,7 +1990,7 @@ use_preset_vocabulary: false
 嗅觉	xiu jue	120472
 嗓	Gsong	120000
 嗓	sang	120000
-嗜	Gseo	108050
+嗜	Gse	108050
 嗜	shi	108050
 嗣	Gsu	102743
 嗣	si	102743
@@ -1986,7 +2007,7 @@ use_preset_vocabulary: false
 嗽	sou	102097
 嘉	Gga	120000
 嘉	jia	120000
-嘘	Gheo	90000
+嘘	Ghe	90000
 嘘	xu	90000
 嘱	Gduk	120000
 嘱	zhu	120000
@@ -2070,9 +2091,9 @@ use_preset_vocabulary: false
 地域	di yu	129440
 场	Gtong	145000
 场	chang	145000
-址	Gdeo	120000
+址	Gde	120000
 址	zhi	120000
-均	Gzeon	155000
+均	Gzen	155000
 均	jun	155000
 坊	Gfong	100000
 坊	fang	100000
@@ -2096,18 +2117,18 @@ use_preset_vocabulary: false
 坚强	Gjiên qiang	125463
 坚强	jian Gxiong	125463
 坚强	jian qiang	125463
-坚持不懈	Gjiên Gteo Gbit Ghai	126073
-坚持不懈	Gjiên Gteo Gbit xie	126073
-坚持不懈	Gjiên Gteo bu Ghai	126073
-坚持不懈	Gjiên Gteo bu xie	126073
+坚持不懈	Gjiên Gte Gbit Ghai	126073
+坚持不懈	Gjiên Gte Gbit xie	126073
+坚持不懈	Gjiên Gte bu Ghai	126073
+坚持不懈	Gjiên Gte bu xie	126073
 坚持不懈	Gjiên chi Gbit Ghai	126073
 坚持不懈	Gjiên chi Gbit xie	126073
 坚持不懈	Gjiên chi bu Ghai	126073
 坚持不懈	Gjiên chi bu xie	126073
-坚持不懈	jian Gteo Gbit Ghai	126073
-坚持不懈	jian Gteo Gbit xie	126073
-坚持不懈	jian Gteo bu Ghai	126073
-坚持不懈	jian Gteo bu xie	126073
+坚持不懈	jian Gte Gbit Ghai	126073
+坚持不懈	jian Gte Gbit xie	126073
+坚持不懈	jian Gte bu Ghai	126073
+坚持不懈	jian Gte bu xie	126073
 坚持不懈	jian chi Gbit Ghai	126073
 坚持不懈	jian chi Gbit xie	126073
 坚持不懈	jian chi bu Ghai	126073
@@ -2133,16 +2154,16 @@ use_preset_vocabulary: false
 坯	pi	104096
 坳	Gngau	72351
 坳	ao	72351
-垂	Gceo	120000
+垂	Gce	120000
 垂	chui	120000
-垂头丧气	Gceo Ghêu Gsong Gxi	120875
-垂头丧气	Gceo Ghêu Gsong qi	120875
-垂头丧气	Gceo Ghêu sang Gxi	120875
-垂头丧气	Gceo Ghêu sang qi	120875
-垂头丧气	Gceo tou Gsong Gxi	120875
-垂头丧气	Gceo tou Gsong qi	120875
-垂头丧气	Gceo tou sang Gxi	120875
-垂头丧气	Gceo tou sang qi	120875
+垂头丧气	Gce Ghêu Gsong Gxi	120875
+垂头丧气	Gce Ghêu Gsong qi	120875
+垂头丧气	Gce Ghêu sang Gxi	120875
+垂头丧气	Gce Ghêu sang qi	120875
+垂头丧气	Gce tou Gsong Gxi	120875
+垂头丧气	Gce tou Gsong qi	120875
+垂头丧气	Gce tou sang Gxi	120875
+垂头丧气	Gce tou sang qi	120875
 垂头丧气	chui Ghêu Gsong Gxi	120875
 垂头丧气	chui Ghêu Gsong qi	120875
 垂头丧气	chui Ghêu sang Gxi	120875
@@ -2230,7 +2251,7 @@ use_preset_vocabulary: false
 墙	qiang	120000
 增	Gzên	120000
 增	zeng	120000
-墟	Gheo	109731
+墟	Ghe	109731
 墟	xu	109731
 墨	Gmiê	120000
 墨	Gmê	120000
@@ -2266,13 +2287,13 @@ use_preset_vocabulary: false
 壳	ke	145000
 壶	Gfu	120000
 壶	hu	120000
-处	Gceo	200000
+处	Gce	200000
 处	chu	200000
-处所	Gceo Gsu	127894
-处所	Gceo suo	127894
+处所	Gce Gsu	127894
+处所	Gce suo	127894
 处所	chu Gsu	127894
 处所	chu suo	127894
-处理	Gceo Gli	123151
+处理	Gce Gli	123151
 处理	chu Gli	123151
 处理	chu li	123151
 备	Gpi	100000
@@ -2364,21 +2385,21 @@ use_preset_vocabulary: false
 天台	Gtiên tai	129693
 天台	tian Gtoi	129693
 天台	tian tai	129693
-天干地支	Gtiên Ggon Gti Gdeo	126410
+天干地支	Gtiên Ggon Gti Gde	126410
 天干地支	Gtiên Ggon Gti zhi	126410
-天干地支	Gtiên Ggon di Gdeo	126410
+天干地支	Gtiên Ggon di Gde	126410
 天干地支	Gtiên Ggon di zhi	126410
-天干地支	Gtiên gan Gti Gdeo	126410
+天干地支	Gtiên gan Gti Gde	126410
 天干地支	Gtiên gan Gti zhi	126410
-天干地支	Gtiên gan di Gdeo	126410
+天干地支	Gtiên gan di Gde	126410
 天干地支	Gtiên gan di zhi	126410
-天干地支	tian Ggon Gti Gdeo	126410
+天干地支	tian Ggon Gti Gde	126410
 天干地支	tian Ggon Gti zhi	126410
-天干地支	tian Ggon di Gdeo	126410
+天干地支	tian Ggon di Gde	126410
 天干地支	tian Ggon di zhi	126410
-天干地支	tian gan Gti Gdeo	126410
+天干地支	tian gan Gti Gde	126410
 天干地支	tian gan Gti zhi	126410
-天干地支	tian gan di Gdeo	126410
+天干地支	tian gan di Gde	126410
 天干地支	tian gan di zhi	126410
 天赋	Gtiên Gfu	122271
 天赋	tian Gfu	122271
@@ -2396,9 +2417,9 @@ use_preset_vocabulary: false
 失	shi	105000
 头	Ghêu	100000
 头	tou	100000
-头世	Ghêu Gseo	100000
+头世	Ghêu Gse	100000
 头世	Ghêu shi	100000
-头世	tou Gseo	100000
+头世	tou Gse	100000
 头世	tou shi	100000
 头发	Ghêu Gwai	120021
 头发	Ghêu fa	120021
@@ -2455,6 +2476,7 @@ use_preset_vocabulary: false
 奶	nai	120000
 奸	Ggan	120000
 奸	jian	120000
+她	Gta	100000
 好	Ghou	200000
 好	hao	200000
 好坏	Ghou Gfai	124251
@@ -2496,7 +2518,7 @@ use_preset_vocabulary: false
 姆妈	mu ma	120232
 姊	Gzu	120000
 姊	zi	120000
-始	Gseo	120000
+始	Gse	120000
 始	shi	120000
 姐	Gjia	145000
 姐	jie	145000
@@ -2590,9 +2612,9 @@ use_preset_vocabulary: false
 孝	Ghau	145000
 孝	Gxiau	145000
 孝	xiao	145000
-孝顺	Gxiau Gheon	125413
+孝顺	Gxiau Ghen	125413
 孝顺	Gxiau shun	125413
-孝顺	xiao Gheon	125413
+孝顺	xiao Ghen	125413
 孝顺	xiao shun	125413
 孟	Gmung	120000
 孟	meng	120000
@@ -2624,10 +2646,15 @@ use_preset_vocabulary: false
 宁静	Gdin jing	124687
 宁静	ning Gqin	124687
 宁静	ning jing	124687
+它	Gta	100000
 宇	Geo	120000
 宇	yu	120000
 守	Gseu	100000
 守	shou	100000
+守着	Gseu Gtok	100000
+守着	Gseu zhe	100000
+守着	shou Gtok	100000
+守着	shou zhe	100000
 安	Gngon	200000
 安	an	200000
 安徽	Gngon Gfi	26864
@@ -2652,7 +2679,7 @@ use_preset_vocabulary: false
 宛	Gwên	120000
 宛	wan	120000
 宜	Gyi	125000
-宜春	Gyi Gceon	124558
+宜春	Gyi Gcen	124558
 宜春	Gyi chun	124558
 宜春	yi chun	124558
 宝	Gbou	150000
@@ -2707,9 +2734,9 @@ use_preset_vocabulary: false
 宵	xiao	120000
 家	Gga	200000
 家	jia	200000
-家具	Gga Gceo	123673
+家具	Gga Gce	123673
 家具	Gga ju	123673
-家具	jia Gceo	123673
+家具	jia Gce	123673
 家具	jia ju	123673
 容	Gyung	130000
 容	rong	130000
@@ -2817,19 +2844,19 @@ use_preset_vocabulary: false
 尤	you	125000
 尧	Gyêu	155000
 尧	yao	155000
-尧舜禹	Gyêu Gheon Geo	124472
-尧舜禹	Gyêu Gheon yu	124472
+尧舜禹	Gyêu Ghen Geo	124472
+尧舜禹	Gyêu Ghen yu	124472
 尧舜禹	Gyêu shun Geo	124472
 尧舜禹	Gyêu shun yu	124472
-尧舜禹	yao Gheon Geo	124472
-尧舜禹	yao Gheon yu	124472
+尧舜禹	yao Ghen Geo	124472
+尧舜禹	yao Ghen yu	124472
 尧舜禹	yao shun Geo	124472
 尧舜禹	yao shun yu	124472
 就	Gqiu	200000
 就	jiu	200000
-尸	Gseo	100000
+尸	Gse	100000
 尸	shi	100000
-尸体	Gseo Gti	120027
+尸体	Gse Gti	120027
 尸体	shi Gti	120027
 尸体	shi ti	120027
 尺	Gtak	120000
@@ -2853,7 +2880,7 @@ use_preset_vocabulary: false
 屁	Gpi	120000
 层	Gcên	200000
 层	ceng	200000
-居	Gzeo	120000
+居	Gze	120000
 居	ju	120000
 屈	Gcet	120000
 屈	qu	120000
@@ -2866,7 +2893,7 @@ use_preset_vocabulary: false
 屋场	Gwuk chang	100000
 屋场	wu Gtong	100000
 屋场	wu chang	100000
-屎	Gseo	115000
+屎	Gse	115000
 屎	shi	115000
 屏	Gpin	150000
 屏	ping	150000
@@ -2897,7 +2924,7 @@ use_preset_vocabulary: false
 屡教不改	lv jiao bu gai	125006
 履	Gli	120000
 履	lv	120000
-屯	Gteon	105000
+屯	Gten	105000
 屯	tun	105000
 山	Gsan	200000
 山	shan	200000
@@ -2921,13 +2948,13 @@ use_preset_vocabulary: false
 岁	sui	120000
 岂	Gxi	120000
 岂	qi	120000
-岂不是	Gxi Gbit Gseo	124798
+岂不是	Gxi Gbit Gse	124798
 岂不是	Gxi Gbit shi	124798
-岂不是	Gxi bu Gseo	124798
+岂不是	Gxi bu Gse	124798
 岂不是	Gxi bu shi	124798
-岂不是	qi Gbit Gseo	124798
+岂不是	qi Gbit Gse	124798
 岂不是	qi Gbit shi	124798
-岂不是	qi bu Gseo	124798
+岂不是	qi bu Gse	124798
 岂不是	qi bu shi	124798
 岐	Gxi	73440
 岐	qi	73440
@@ -2997,7 +3024,7 @@ use_preset_vocabulary: false
 左	zuo	145000
 巧	Gkau	120000
 巧	qiao	120000
-巨	Gceo	100000
+巨	Gce	100000
 巨	ju	100000
 巩	Ggung	108130
 巩	gong	108130
@@ -3024,7 +3051,7 @@ use_preset_vocabulary: false
 巾	Gjin	120000
 币	Gpi	200000
 币	bi	200000
-市	Gseo	160000
+市	Gse	160000
 市	shi	160000
 布	Gbu	130000
 布	Gpu	130000
@@ -3143,11 +3170,12 @@ use_preset_vocabulary: false
 床榻	Gcong ta	124321
 床榻	chuang Gtat	124321
 床榻	chuang ta	124321
-序	Gheo	170000
+序	Ghe	170000
 序	Gxi	170000
 序	xu	170000
-序列	Gheo Gliêt	129063
-序列	Gheo lie	129063
+序列	Gxi Gliêt	129063
+序列	Gxi lie	129063
+序列	Whe Gliêt	129063
 序列	xu Gliêt	129063
 序列	xu lie	129063
 庐	Glu	120000
@@ -3211,9 +3239,13 @@ use_preset_vocabulary: false
 开会	kai Gfi	120720
 开会	kai Gfêi	129457
 开会	kai hui	129457
-开皴	Gkoi Gzeon	122364
+开始	Gkoi Gse	100000
+开始	Gkoi shi	100000
+开始	kai Gse	100000
+开始	kai shi	100000
+开皴	Gkoi Gzen	122364
 开皴	Gkoi cun	122364
-开皴	kai Gzeon	122364
+开皴	kai Gzen	122364
 开皴	kai cun	122364
 异	Gyi	150000
 弃	Gxi	101620
@@ -3243,6 +3275,14 @@ use_preset_vocabulary: false
 弟	di	100000
 张	Gdong	170000
 张	zhang	170000
+张开口	Gdong Gkoi Gkiêu	100000
+张开口	Gdong Gkoi kou	100000
+张开口	Gdong kai Gkiêu	100000
+张开口	Gdong kai kou	100000
+张开口	zhang Gkoi Gkiêu	100000
+张开口	zhang Gkoi kou	100000
+张开口	zhang kai Gkiêu	100000
+张开口	zhang kai kou	100000
 弦	Gxyuon	120000
 弦	xian	120000
 弯	Gwan	120000
@@ -3388,7 +3428,7 @@ use_preset_vocabulary: false
 忒好	Gtêt hao	120441
 忒好	te Ghou	120441
 忒好	te hao	120441
-志	Gdeo	120000
+志	Gde	120000
 志	zhi	120000
 忘	Gwong	120000
 忘	wang	120000
@@ -3398,16 +3438,17 @@ use_preset_vocabulary: false
 忠	zhong	120000
 忧	Gyiu	120000
 忧	you	120000
-忧郁	Gyiu Ge	122204
+忧郁	Gyiu Geo	122204
+忧郁	Gyiu Wyiuk	122204
 忧郁	Gyiu yu	122204
-忧郁	you Ge	122204
+忧郁	you Geo	122204
 忧郁	you yu	122204
 快	Gkuai	200000
 念	Gyong	200000
 念	nian	200000
-念书	Gyong Gheo	100000
+念书	Gyong Ghe	100000
 念书	Gyong shu	100000
-念书	nian Gheo	100000
+念书	nian Ghe	100000
 念书	nian shu	100000
 念经	Gyong Gjin	123959
 念经	Gyong jing	123959
@@ -3466,7 +3507,7 @@ use_preset_vocabulary: false
 怱	cong	5281
 总	Gzung	200000
 总	zong	200000
-恃	Gseo	107463
+恃	Gse	107463
 恃	shi	107463
 恋	Gliên	120000
 恋	lian	120000
@@ -3543,7 +3584,7 @@ use_preset_vocabulary: false
 惟	wei	145000
 惠	Gfi	145000
 惠	hui	145000
-惧	Gceo	104048
+惧	Gce	104048
 惧	ju	104048
 惨	Gcon	120000
 惨	can	120000
@@ -3641,11 +3682,11 @@ use_preset_vocabulary: false
 戊戌变法	wu xu bian fa	122926
 戌	Gxit	145000
 戌	xu	145000
-戌时	Gxit Gseo	125446
+戌时	Gxit Gse	125446
 戌时	Gxit shi	125446
-戌时	xu Gseo	125446
+戌时	xu Gse	125446
 戌时	xu shi	125446
-戍	Gheo	70725
+戍	Ghe	70725
 戍	shu	70725
 戎	Glung	120000
 戎	Gyung	120000
@@ -3707,9 +3748,10 @@ use_preset_vocabulary: false
 扇	shan	120000
 手	Gseu	200000
 手	shou	200000
-手术	Gseu Ghet	126510
+手术	Gseu Ghe	126510
+手术	Gseu Whet	126510
 手术	Gseu shu	126510
-手术	shou Ghet	126510
+手术	shou Ghe	126510
 手术	shou shu	126510
 手表	Gseu Gbiêu	121740
 手表	Gseu biao	121740
@@ -3820,6 +3862,7 @@ use_preset_vocabulary: false
 技	Gxi	120000
 技	ji	120000
 技术	Gxi Ghe	129905
+技术	Gxi Whet	129905
 技术	Gxi shu	129905
 技术	ji Ghe	129905
 技术	ji shu	129905
@@ -3915,7 +3958,7 @@ use_preset_vocabulary: false
 拍	pai	120000
 拎	Glin	125996
 拐	Gguai	120000
-拒	Gceo	100000
+拒	Gce	100000
 拒	ju	100000
 拓	Gtat	100000
 拓	tuo	100000
@@ -3942,7 +3985,7 @@ use_preset_vocabulary: false
 拗捩	Gngau lie	100000
 拗捩	ao Gliêt	100000
 拗捩	ao lie	100000
-拘	Gzeo	120000
+拘	Gze	120000
 拘	ju	120000
 拙	Gzok	120000
 拙	zhuo	120000
@@ -3984,9 +4027,9 @@ use_preset_vocabulary: false
 拳	quan	145000
 拴	Gsuon	120000
 拴	shuan	120000
-拴住	Gsuon Gceo	129022
+拴住	Gsuon Gce	129022
 拴住	Gsuon zhu	129022
-拴住	shuan Gceo	129022
+拴住	shuan Gce	129022
 拴住	shuan zhu	129022
 拼	Gpin	120000
 拼	Gpên	120000
@@ -3997,10 +4040,10 @@ use_preset_vocabulary: false
 拾	shi	100000
 拿	Glak	200000
 拿	na	200000
-持	Gteo	125000
+持	Gte	125000
 持	chi	125000
 挂	Ggua	130000
-指	Gdeo	200000
+指	Gde	200000
 指	zhi	200000
 按	Gngon	200000
 按	an	200000
@@ -4072,7 +4115,7 @@ use_preset_vocabulary: false
 捧	peng	120000
 捩	Gliêt	100000
 捩	lie	100000
-据	Gzeo	120000
+据	Gze	120000
 据	ju	120000
 捷	Gqiêt	120000
 捷	jie	120000
@@ -4141,6 +4184,12 @@ use_preset_vocabulary: false
 提	Gti	120000
 提	Gtia	120000
 提	ti	120000
+提上来	Gtia Gsong Glai	100000
+提上来	Gtia shang Glai	100000
+提上来	Wti Gsong Glai	100000
+提上来	ti Gsong Glai	100000
+提上来	ti shang Glai	100000
+提上来	ti shang lai	100000
 提倡	Gti Gtong	122156
 提倡	Gti chang	122156
 提倡	Wtia Gtong	122156
@@ -4164,6 +4213,9 @@ use_preset_vocabulary: false
 揽	Glan	120000
 搀	Gcan	120000
 搀	chan	120000
+搀扶	Gcan Gfu	100000
+搀扶	chan Gfu	100000
+搀扶	chan fu	100000
 搁	Ggok	200000
 搁	ge	200000
 搂	Glêu	125000
@@ -4296,7 +4348,7 @@ use_preset_vocabulary: false
 攒钱	zan qian	122434
 攘	Glong	70380
 攘	rang	70380
-支	Gdeo	120000
+支	Gde	120000
 支	zhi	120000
 收	Gseu	105000
 收	shou	105000
@@ -4310,6 +4362,11 @@ use_preset_vocabulary: false
 放假	Gfong jia	124953
 放假	fang Gga	124953
 放假	fang jia	124953
+放牛	Gfong Gyiu	100000
+放牛	Gfong Wngiêu	100000
+放牛	Gfong niu	100000
+放牛	fang Gyiu	100000
+放牛	fang niu	100000
 放纵	Gfong Gzung	125361
 放纵	Gfong zong	125361
 放纵	fang Gzung	125361
@@ -4335,9 +4392,9 @@ use_preset_vocabulary: false
 救	Gjiu	145000
 教	Ggau	200000
 教	jiao	200000
-教书	Ggau Gheo	129838
+教书	Ggau Ghe	129838
 教书	Ggau shu	129838
-教书	jiao Gheo	129838
+教书	jiao Ghe	129838
 教书	jiao shu	129838
 教育	Ggau Gyiuk	123751
 教育	Ggau yu	123751
@@ -4426,7 +4483,7 @@ use_preset_vocabulary: false
 方便	Gfong bian	129223
 方便	fang Gpiên	129223
 方便	fang bian	129223
-施	Gseo	145000
+施	Gse	145000
 施	shi	145000
 旁	Gpong	120000
 旁	pang	120000
@@ -4462,7 +4519,7 @@ use_preset_vocabulary: false
 旦	Gdan	145000
 旧	Gxiu	200000
 旧	jiu	200000
-旨	Gdeo	120000
+旨	Gde	120000
 旨	zhi	120000
 早	Gzau	200000
 早	Gzou	200000
@@ -4475,22 +4532,22 @@ use_preset_vocabulary: false
 旬	xun	120000
 旱	Ghon	120000
 旱	han	120000
-时	Gseo	200000
+时	Gse	200000
 时	shi	200000
-时候	Gseo Ghêu	119487
-时候	Gseo hou	119487
+时候	Gse Ghêu	119487
+时候	Gse hou	119487
 时候	shi Ghêu	119487
 时候	shi hou	119487
-时刻	Gseo Gkiêt	124359
-时刻	Gseo ke	124359
+时刻	Gse Gkiêt	124359
+时刻	Gse ke	124359
 时刻	shi Gkiêt	124359
 时刻	shi ke	124359
-时钟	Gseo Gjiung	128667
-时钟	Gseo zhong	128667
+时钟	Gse Gjiung	128667
+时钟	Gse zhong	128667
 时钟	shi Gjiung	128667
 时钟	shi zhong	128667
-时间	Gseo Ggan	126518
-时间	Gseo jian	126518
+时间	Gse Ggan	126518
+时间	Gse jian	126518
 时间	shi Ggan	126518
 时间	shi jian	126518
 旷	Gkong	120000
@@ -4501,15 +4558,20 @@ use_preset_vocabulary: false
 昂	ang	145000
 昆	Gkuen	120000
 昆	kun	120000
-昆仑	Gkuen Gleon	128913
+昆仑	Gkuen Glen	128913
 昆仑	Gkuen lun	128913
-昆仑	kun Gleon	128913
+昆仑	kun Glen	128913
 昆仑	kun lun	128913
 昌	Gtong	156892
 昌	chang	156892
 明	Gmiang	120000
 明	Gmin	120000
 明	ming	120000
+明天	Gmin Gtiên	100000
+明天	Gmin tian	100000
+明天	Wmiang Gtiên	100000
+明天	ming Gtiên	100000
+明天	ming tian	100000
 明日	Gmiang Gyit	200000
 明日	Gmiang Wlet	200000
 明日	Gmiang ri	200000
@@ -4555,16 +4617,20 @@ use_preset_vocabulary: false
 星星	xing xing	118915
 映	Gyin	120000
 映	ying	120000
-春	Gceon	120000
+春	Gcen	120000
 春	chun	120000
-春夏	Gceon Gha	122632
-春夏	Gceon xia	122632
+春夏	Gcen Gha	122632
+春夏	Gcen xia	122632
 春夏	chun Gha	122632
 春夏	chun xia	122632
 昧	Gmi	100931
 昧	mei	100931
 昨	Gcok	120000
 昨	zuo	120000
+昨天	Gcok Gtiên	100000
+昨天	Gcok tian	100000
+昨天	zuo Gtiên	100000
+昨天	zuo tian	100000
 昨日	Gcok Gyit	175000
 昨日	Gcok Wlet	175000
 昨日	Gcok ri	175000
@@ -4572,7 +4638,7 @@ use_preset_vocabulary: false
 昨日	zuo ri	175000
 昭	Gdêu	120000
 昭	zhao	120000
-是	Gseo	156452
+是	Gse	156452
 是	shi	156452
 昼	Gdeu	155000
 昼	zhou	155000
@@ -4589,11 +4655,11 @@ use_preset_vocabulary: false
 晒	shai	120000
 晓	Gxiêu	145000
 晓	xiao	145000
-晕	Geon	120000
-晕	Gweon	120000
+晕	Gen	120000
+晕	Gwun	120000
 晕	yun	120000
-晕倒	Geon Gdou	129090
-晕倒	Geon dao	129090
+晕倒	Gen Gdou	129090
+晕倒	Gen dao	129090
 晕倒	yun Gdou	129090
 晕倒	yun dao	129090
 晚	Gwan	190000
@@ -4611,11 +4677,11 @@ use_preset_vocabulary: false
 晴	qing	120000
 晶	Gjin	120000
 晶	jing	120000
-智	Gdeo	120000
+智	Gde	120000
 智	zhi	120000
 暂	Gcan	120000
 暂	zan	120000
-暑	Gheo	130000
+暑	Ghe	130000
 暑	shu	130000
 暖	Gluon	120000
 暖	nuan	120000
@@ -4725,7 +4791,7 @@ use_preset_vocabulary: false
 术	Ghe	105000
 术	Ghet	105000
 术	shu	105000
-朱	Gzeo	150000
+朱	Gze	150000
 朱	zhu	150000
 朴	Gpiêu	120000
 朴	Gpuk	120000
@@ -4804,7 +4870,7 @@ use_preset_vocabulary: false
 杯	bei	120000
 杰	Gxiêt	120000
 杰	jie	120000
-杵	Gceo	90000
+杵	Gce	90000
 杵	chu	90000
 杷	Gbak	90000
 杷	pa	90000
@@ -4814,9 +4880,9 @@ use_preset_vocabulary: false
 松散	Gsung Gsan	120700
 松散	song Gsan	120700
 松散	song san	120700
-松树	Gxiung Gheo	126401
+松树	Gxiung Ghe	126401
 松树	Gxiung shu	126401
-松树	song Gheo	126401
+松树	song Ghe	126401
 松树	song shu	126401
 松紧	Gsung Gjin	122011
 松紧	song Gjin	122011
@@ -4868,12 +4934,12 @@ use_preset_vocabulary: false
 果核	Gguo Ghêt	126242
 果核	Gguo he	126242
 果核	guo he	126242
-枝	Gdeo	120000
+枝	Gde	120000
 枝	zhi	120000
-枢	Gceo	120000
+枢	Gce	120000
 枢	shu	120000
-枢纽	Gceo Gyiu	128381
-枢纽	Gceo niu	128381
+枢纽	Gce Gyiu	128381
+枢纽	Gce niu	128381
 枢纽	shu Gyiu	128381
 枢纽	shu niu	128381
 枣	Gzou	145000
@@ -4885,9 +4951,9 @@ use_preset_vocabulary: false
 枯	Gku	120000
 架	Gga	145000
 架	jia	145000
-架势	Gga Gseo	100000
+架势	Gga Gse	100000
 架势	Gga shi	100000
-架势	jia Gseo	100000
+架势	jia Gse	100000
 架势	jia shi	100000
 柄	Gbin	120000
 柄	bing	120000
@@ -4898,9 +4964,9 @@ use_preset_vocabulary: false
 柏林	Gbêt Glin	128279
 柏林	bo Glin	128279
 柏林	bo lin	128279
-柏树	Gbak Gheo	127291
+柏树	Gbak Ghe	127291
 柏树	Gbak shu	127291
-柏树	bai Gheo	127291
+柏树	bai Ghe	127291
 柏树	bai shu	127291
 某	Gmêu	200000
 某	mou	200000
@@ -4919,14 +4985,14 @@ use_preset_vocabulary: false
 柩	Gjiu	78766
 柬	Ggan	108030
 柬	jian	108030
-柱	Gceo	105000
+柱	Gce	105000
 柱	zhu	105000
 柳	Gliu	120000
 柴	Gcai	120000
 柴	chai	120000
 柿	Gcu	100000
 柿	shi	100000
-栀	Gdeo	90000
+栀	Gde	90000
 栀	zhi	90000
 栅	Gsak	120000
 栅	zha	120000
@@ -4937,17 +5003,17 @@ use_preset_vocabulary: false
 栋	Gdung	120000
 栋	dong	120000
 栏	Glan	120000
-树	Gheo	155000
+树	Ghe	155000
 树	shu	155000
-树丛	Gheo Gqiung	127145
-树丛	Gheo cong	127145
+树丛	Ghe Gqiung	127145
+树丛	Ghe cong	127145
 树丛	shu Gqiung	127145
 树丛	shu cong	127145
-树梢	Gheo Gsau	124304
-树梢	Gheo shao	124304
+树梢	Ghe Gsau	124304
+树梢	Ghe shao	124304
 树梢	shu Gsau	124304
 树梢	shu shao	124304
-树荫	Gheo Gyin	124278
+树荫	Ghe Gyin	124278
 树荫	shu Gyin	124278
 树荫	shu yin	124278
 栖	Gqit	120000
@@ -4959,7 +5025,7 @@ use_preset_vocabulary: false
 校对	Gxiau dui	127866
 校对	jiao Gdei	127866
 校对	jiao dui	127866
-株	Gzeo	100000
+株	Gze	100000
 株	zhu	100000
 样	Gyong	200000
 样	yang	200000
@@ -5048,9 +5114,9 @@ use_preset_vocabulary: false
 棍	gun	120000
 棒	Gpong	120000
 棒	bang	120000
-棒槌	Gpong Gceo	124882
+棒槌	Gpong Gce	124882
 棒槌	Gpong chui	124882
-棒槌	bang Gceo	124882
+棒槌	bang Gce	124882
 棒槌	bang chui	124882
 棕	Gzung	120000
 棕	zong	120000
@@ -5109,7 +5175,7 @@ use_preset_vocabulary: false
 榴	Gliu	120000
 榻	Gtat	72139
 榻	ta	72139
-槌	Gceo	90000
+槌	Gce	90000
 槌	chui	90000
 槐	Gfai	120000
 槐	huai	120000
@@ -5155,9 +5221,9 @@ use_preset_vocabulary: false
 橙子	cheng zi	127497
 橡	Gxiong	120000
 橡	xiang	120000
-橡树	Gxiong Gheo	120542
+橡树	Gxiong Ghe	120542
 橡树	Gxiong shu	120542
-橡树	xiang Gheo	120542
+橡树	xiang Ghe	120542
 橡树	xiang shu	120542
 橹	Glu	90000
 檀	Gtan	120000
@@ -5176,31 +5242,34 @@ use_preset_vocabulary: false
 欣	Gxin	120000
 欧	Gngiêu	145000
 欧	ou	145000
-欲	Ge	120000
+欲	Geo	120000
 欲	Gyiuk	120000
 欲	yu	120000
-欲望	Ge Gwong	126689
-欲望	Ge wang	126689
+欲望	Geo Gwong	126689
+欲望	Geo wang	126689
 欲望	Gyiuk Gwong	129031
 欲望	Gyiuk wang	129031
+欲望	Weo Gwong	129031
+欲望	Wyiuk Gwong	126689
 欲望	yu Gwong	129031
 欲望	yu wang	129031
-欲速则不达	Ge Gsuk Gzêt Gbit Gtat	125147
-欲速则不达	Ge Gsuk Gzêt Gbit da	125147
-欲速则不达	Ge Gsuk Gzêt bu Gtat	125147
-欲速则不达	Ge Gsuk Gzêt bu da	125147
-欲速则不达	Ge Gsuk ze Gbit Gtat	125147
-欲速则不达	Ge Gsuk ze Gbit da	125147
-欲速则不达	Ge Gsuk ze bu Gtat	125147
-欲速则不达	Ge Gsuk ze bu da	125147
-欲速则不达	Ge su Gzêt Gbit Gtat	125147
-欲速则不达	Ge su Gzêt Gbit da	125147
-欲速则不达	Ge su Gzêt bu Gtat	125147
-欲速则不达	Ge su Gzêt bu da	125147
-欲速则不达	Ge su ze Gbit Gtat	125147
-欲速则不达	Ge su ze Gbit da	125147
-欲速则不达	Ge su ze bu Gtat	125147
-欲速则不达	Ge su ze bu da	125147
+欲速则不达	Geo Gsuk Gzêt Gbit Gtat	125147
+欲速则不达	Geo Gsuk Gzêt Gbit da	125147
+欲速则不达	Geo Gsuk Gzêt bu Gtat	125147
+欲速则不达	Geo Gsuk Gzêt bu da	125147
+欲速则不达	Geo Gsuk ze Gbit Gtat	125147
+欲速则不达	Geo Gsuk ze Gbit da	125147
+欲速则不达	Geo Gsuk ze bu Gtat	125147
+欲速则不达	Geo Gsuk ze bu da	125147
+欲速则不达	Geo su Gzêt Gbit Gtat	125147
+欲速则不达	Geo su Gzêt Gbit da	125147
+欲速则不达	Geo su Gzêt bu Gtat	125147
+欲速则不达	Geo su Gzêt bu da	125147
+欲速则不达	Geo su ze Gbit Gtat	125147
+欲速则不达	Geo su ze Gbit da	125147
+欲速则不达	Geo su ze bu Gtat	125147
+欲速则不达	Geo su ze bu da	125147
+欲速则不达	Wyiuk Gsuk Gzêt Gbit Gtat	125147
 欲速则不达	yu Gsuk Gzêt Gbit Gtat	125147
 欲速则不达	yu Gsuk Gzêt Gbit da	125147
 欲速则不达	yu Gsuk Gzêt bu Gtat	125147
@@ -5227,7 +5296,7 @@ use_preset_vocabulary: false
 歉	qian	120000
 歌	Ggo	145000
 歌	ge	145000
-止	Gdeo	145000
+止	Gde	145000
 止	zhi	145000
 正	Gdang	200000
 正	zheng	200000
@@ -5249,7 +5318,7 @@ use_preset_vocabulary: false
 殃	yang	120000
 殉	Gxin	100710
 殉	xun	100710
-殊	Gheo	130000
+殊	Ghe	130000
 殊	shu	130000
 残	Gcan	120000
 殓	Gliên	90000
@@ -5288,18 +5357,18 @@ use_preset_vocabulary: false
 毫	Ghou	120000
 毫	hao	120000
 毯	Gtan	120000
-氏	Gseo	145000
+氏	Gse	145000
 氏	shi	145000
 民	Gmin	125000
 气	Gxi	180000
 气	qi	180000
-水	Gheo	200000
+水	Ghe	200000
 水	shui	200000
-水渠	Gheo Ggiê	123976
-水渠	Gheo qu	123976
+水渠	Ghe Ggiê	123976
+水渠	Ghe qu	123976
 水渠	shui Ggiê	123976
 水渠	shui qu	123976
-水银	Gheo Gyin	206
+水银	Ghe Gyin	206
 水银	shui Gyin	206
 水银	shui yin	206
 永	Gen	120000
@@ -5329,10 +5398,10 @@ use_preset_vocabulary: false
 汞	gong	129552
 江	Gjiong	150000
 江	jiang	150000
-池	Gteo	120000
+池	Gte	120000
 池	chi	120000
-池塘	Gteo Gtong	123829
-池塘	Gteo tang	123829
+池塘	Gte Gtong	123829
+池塘	Gte tang	123829
 池塘	chi Gtong	123829
 池塘	chi tang	123829
 污	Gwu	120000
@@ -5385,7 +5454,7 @@ use_preset_vocabulary: false
 河	he	145000
 油	Gyiu	145000
 油	you	145000
-治	Gteo	200000
+治	Gte	200000
 治	zhi	200000
 沼	Gdêu	109461
 沼	zhao	109461
@@ -5403,9 +5472,9 @@ use_preset_vocabulary: false
 泌	mi	120000
 泔	Ggon	71615
 泔	gan	71615
-泔水	Ggon Gheo	122673
+泔水	Ggon Ghe	122673
 泔水	Ggon shui	122673
-泔水	gan Gheo	122673
+泔水	gan Ghe	122673
 泔水	gan shui	122673
 法	Gfat	120000
 法	fa	120000
@@ -5417,13 +5486,13 @@ use_preset_vocabulary: false
 泣	qi	120000
 泥	Glai	120000
 泥	ni	120000
-注	Gzeo	150000
+注	Gze	150000
 注	zhu	150000
-注意	Gzeo Gyi	124915
+注意	Gze Gyi	124915
 注意	zhu Gyi	124915
 注意	zhu yi	124915
-注释	Gzeo Gset	128055
-注释	Gzeo shi	128055
+注释	Gze Gset	128055
+注释	Gze shi	128055
 注释	zhu Gset	128055
 注释	zhu shi	128055
 泪	Gli	130000
@@ -5444,13 +5513,16 @@ use_preset_vocabulary: false
 洒	Gsai	120000
 洒	Gxia	120000
 洒	sa	120000
-洒水	Gsai Gheo	121573
+洒水	Gsai Ghe	121573
 洒水	Gsai shui	121573
-洒水	Gxia Gheo	120630
+洒水	Gxia Ghe	120630
 洒水	Gxia shui	120630
-洒水	sa Gheo	121573
+洒水	sa Ghe	121573
 洒水	sa shui	121573
 洗	Gxi	170000
+洗涮	Gxi Gsuon	100000
+洗涮	Gxi shuan	100000
+洗涮	xi shuan	100000
 洛	Glok	120000
 洛	luo	120000
 洞	Gtung	195000
@@ -5557,7 +5629,7 @@ use_preset_vocabulary: false
 涛	tao	125000
 涝	Glou	107429
 涝	lao	107429
-润	Gleon	100000
+润	Glen	100000
 润	run	100000
 涧	Ggan	103773
 涧	jian	103773
@@ -5584,6 +5656,9 @@ use_preset_vocabulary: false
 淆	Gxiau	104633
 淆	xiao	104633
 淋	Glin	145000
+淋雨	Glin Geo	100000
+淋雨	Glin yu	100000
+淋雨	lin yu	100000
 淑	Gsuk	120000
 淑	shu	120000
 淘	Gtou	120000
@@ -5624,9 +5699,9 @@ use_preset_vocabulary: false
 渔	yu	120000
 渗	Gsên	108153
 渗	shen	108153
-渗水	Gsên Gheo	126290
+渗水	Gsên Ghe	126290
 渗水	Gsên shui	126290
-渗水	shen Gheo	126290
+渗水	shen Ghe	126290
 渗水	shen shui	126290
 渠	Ggiê	121305
 渠	qu	121305
@@ -5682,7 +5757,7 @@ use_preset_vocabulary: false
 滔	tao	120000
 滚	Gguen	120000
 滚	gun	120000
-滞	Gteo	120000
+滞	Gte	120000
 滞	zhi	120000
 满	Gmên	200000
 满	man	200000
@@ -5693,9 +5768,9 @@ use_preset_vocabulary: false
 滤	Gli	120000
 滤	Glê	120000
 滤	lv	120000
-滤水	Glê Gheo	127167
+滤水	Glê Ghe	127167
 滤水	Glê shui	127167
-滤水	lv Gheo	127167
+滤水	lv Ghe	127167
 滤水	lv shui	127167
 滥	Glan	103472
 滩	Gtan	120000
@@ -5865,9 +5940,9 @@ use_preset_vocabulary: false
 焦	jiao	120000
 焯	Gcêu	73647
 焯	chao	73647
-焯水	Gcêu Gheo	121163
+焯水	Gcêu Ghe	121163
 焯水	Gcêu shui	121163
-焯水	chao Gheo	121163
+焯水	chao Ghe	121163
 焯水	chao shui	121163
 焰	Gyên	120000
 焰	yan	120000
@@ -5881,21 +5956,21 @@ use_preset_vocabulary: false
 照	zhao	120000
 煨	Gwêi	95000
 煨	wei	95000
-煨红薯	Gwêi Gfung Gheo	127556
+煨红薯	Gwêi Gfung Ghe	127556
 煨红薯	Gwêi Gfung shu	127556
-煨红薯	Gwêi hong Gheo	127556
+煨红薯	Gwêi hong Ghe	127556
 煨红薯	Gwêi hong shu	127556
-煨红薯	wei Gfung Gheo	127556
+煨红薯	wei Gfung Ghe	127556
 煨红薯	wei Gfung shu	127556
-煨红薯	wei hong Gheo	127556
+煨红薯	wei hong Ghe	127556
 煨红薯	wei hong shu	127556
-煮	Gzeo	150000
+煮	Gze	150000
 煮	zhu	150000
 熄	Gxit	120000
 熄	xi	120000
 熊	Gxiung	170000
 熊	xiong	170000
-熏	Gheon	120000
+熏	Ghen	120000
 熏	xun	120000
 熔	Gyung	102735
 熔	rong	102735
@@ -5904,10 +5979,10 @@ use_preset_vocabulary: false
 熟	shu	150000
 熥	Gtên	123946
 熥	teng	123946
-熨	Geon	120000
+熨	Gen	120000
 熨	yun	120000
-熨烫	Geon Gtong	126242
-熨烫	Geon tang	126242
+熨烫	Gen Gtong	126242
+熨烫	Gen tang	126242
 熨烫	yun Gtong	126242
 熨烫	yun tang	126242
 熬	Gngou	120000
@@ -5950,6 +6025,7 @@ use_preset_vocabulary: false
 爷	Gya	155000
 爷	ye	155000
 爸	Gba	120000
+爸爸	Gba Gba	100000
 爹	Gya	100000
 爹	die	100000
 爽	Gsong	120000
@@ -6050,25 +6126,25 @@ use_preset_vocabulary: false
 猝死	Gcet si	121779
 猝死	cu Gsu	121779
 猝死	cu si	121779
-猪	Gzeo	200000
+猪	Gze	200000
 猪	zhu	200000
-猪圈	Gzeo Gjyuon	121278
-猪圈	Gzeo quan	121278
+猪圈	Gze Gjyuon	121278
+猪圈	Gze quan	121278
 猪圈	zhu Gjyuon	121278
 猪圈	zhu quan	121278
-猪肉脯	Gzeo Gyiuk Gbu	120346
-猪肉脯	Gzeo Gyiuk pu	120346
-猪肉脯	Gzeo rou Gbu	120346
-猪肉脯	Gzeo rou pu	120346
+猪肉脯	Gze Gyiuk Gbu	120346
+猪肉脯	Gze Gyiuk pu	120346
+猪肉脯	Gze rou Gbu	120346
+猪肉脯	Gze rou pu	120346
 猪肉脯	zhu Gyiuk Gbu	120346
 猪肉脯	zhu Gyiuk pu	120346
 猪肉脯	zhu rou Gbu	120346
 猪肉脯	zhu rou pu	120346
-猪肚	Gzeo Gdu	121069
+猪肚	Gze Gdu	121069
 猪肚	zhu Gdu	121069
 猪肚	zhu du	121069
-猪食	Gzeo Gset	15
-猪食	Gzeo shi	15
+猪食	Gze Gset	15
+猪食	Gze shi	15
 猪食	zhu Gset	15
 猪食	zhu shi	15
 猫	Gmau	120000
@@ -6091,10 +6167,10 @@ use_preset_vocabulary: false
 率领	Gsoi ling	128419
 率领	shuai Glin	128419
 率领	shuai ling	128419
-玉	Ge	125000
+玉	Geo	125000
 玉	yu	125000
-玉璧	Ge Gbit	127577
-玉璧	Ge bi	127577
+玉璧	Geo Gbit	127577
+玉璧	Geo bi	127577
 玉璧	yu Gbit	127577
 玉璧	yu bi	127577
 王	Gwong	145000
@@ -6113,7 +6189,7 @@ use_preset_vocabulary: false
 珊	shan	105907
 珍	Gden	120000
 珍	zhen	120000
-珠	Gzeo	125000
+珠	Gze	125000
 珠	zhu	125000
 班	Gban	120000
 球	Gxiu	130000
@@ -6248,7 +6324,7 @@ use_preset_vocabulary: false
 番	Gfan	145000
 疆	Gjiong	120000
 疆	jiang	120000
-疏	Gheo	120000
+疏	Ghe	120000
 疏	Gsu	120000
 疏	shu	120000
 疑	Gyi	135000
@@ -6292,10 +6368,10 @@ use_preset_vocabulary: false
 症	zheng	120000
 痒	Gyong	120000
 痒	yang	120000
-痔	Gteo	90000
+痔	Gte	90000
 痔	zhi	90000
-痔疮	Gteo Gcong	123447
-痔疮	Gteo chuang	123447
+痔疮	Gte Gcong	123447
+痔疮	Gte chuang	123447
 痔疮	zhi Gcong	123447
 痔疮	zhi chuang	123447
 痕	Ghên	145000
@@ -6306,7 +6382,7 @@ use_preset_vocabulary: false
 痢疾	Gli Gqit	121432
 痢疾	Gli ji	121432
 痢疾	li ji	121432
-痣	Gdeo	90000
+痣	Gde	90000
 痣	zhi	90000
 痰	Gtan	145000
 痰盂	Gtan Geo	124703
@@ -6318,7 +6394,7 @@ use_preset_vocabulary: false
 痱子	Gfi zi	122972
 痱子	fei Gzu	122972
 痱子	fei zi	122972
-痴	Gteo	120000
+痴	Gte	120000
 痴	chi	120000
 痹	Gbi	106617
 瘊	Ghêu	71406
@@ -6341,9 +6417,9 @@ use_preset_vocabulary: false
 登	deng	145000
 白	Gpak	120000
 白	bai	120000
-白云	Gpak Geon	127954
+白云	Gpak Gen	127954
 白云	Gpak yun	127954
-白云	bai Geon	127954
+白云	bai Gen	127954
 白云	bai yun	127954
 白糖	Gpak Ghong	123488
 白糖	Gpak tang	123488
@@ -6368,7 +6444,7 @@ use_preset_vocabulary: false
 皮	Gpi	130000
 皱	Gzêu	120000
 皱	zhou	120000
-皴	Gzeon	77917
+皴	Gzen	77917
 皴	cun	77917
 皿	Gmin	120000
 盂	Geo	90000
@@ -6391,9 +6467,9 @@ use_preset_vocabulary: false
 盐	yan	126697
 监	Ggan	120000
 监	jian	120000
-监视	Ggan Gseo	123032
+监视	Ggan Gse	123032
 监视	Ggan shi	123032
-监视	jian Gseo	123032
+监视	jian Gse	123032
 监视	jian shi	123032
 盒	Ghot	120000
 盒	he	120000
@@ -6418,6 +6494,16 @@ use_preset_vocabulary: false
 目的	Gmuk di	125958
 目的	mu Gdit	125958
 目的	mu di	125958
+盯	Gten	150204
+盯	ding	150204
+盯着看	Gten Gtok Gkon	100000
+盯着看	Gten Gtok kan	100000
+盯着看	Gten zhe Gkon	100000
+盯着看	Gten zhe kan	100000
+盯着看	ding Gtok Gkon	100000
+盯着看	ding Gtok kan	100000
+盯着看	ding zhe Gkon	100000
+盯着看	ding zhe kan	100000
 盲	Gmong	120000
 盲	mang	120000
 直	Gtet	130000
@@ -6440,7 +6526,7 @@ use_preset_vocabulary: false
 相骂	xiang Gma	100000
 相骂	xiang ma	100000
 盼	Gpan	120000
-盾	Gdeon	110000
+盾	Gden	110000
 盾	dun	110000
 省	Gsang	55000
 省	Gsên	55000
@@ -6533,17 +6619,17 @@ use_preset_vocabulary: false
 瞳	tong	170000
 瞻	Gdên	104994
 瞻	zhan	104994
-瞿	Gceo	150000
+瞿	Gce	150000
 瞿	qu	150000
 矛	Gmau	120000
 矛	mao	120000
-知	Gdeo	185000
+知	Gde	185000
 知	zhi	185000
-知觉	Gdeo Ggok	125434
-知觉	Gdeo jue	125434
+知觉	Gde Ggok	125434
+知觉	Gde jue	125434
 知觉	zhi Ggok	125434
 知觉	zhi jue	125434
-矩	Gzeo	120000
+矩	Gze	120000
 矩	ju	120000
 矫	Ggau	100956
 矫	jiao	100956
@@ -6614,7 +6700,7 @@ use_preset_vocabulary: false
 磷	Glin	104900
 礓	Gjiong	76189
 礓	jiang	76189
-示	Gseo	200000
+示	Gse	200000
 示	shi	200000
 礼	Gli	145000
 礼拜一	Gli Gbai Gyit	100000
@@ -6658,9 +6744,9 @@ use_preset_vocabulary: false
 禀告	bing Ggou	123789
 禀告	bing gao	123789
 禁	Gjin	120000
-禁不住	Gjin Gbit Gceo	127997
+禁不住	Gjin Gbit Gce	127997
 禁不住	Gjin Gbit zhu	127997
-禁不住	Gjin bu Gceo	127997
+禁不住	Gjin bu Gce	127997
 禁不住	Gjin bu zhu	127997
 禁不住	jin bu zhu	127997
 禄	Gliuk	105782
@@ -6706,9 +6792,9 @@ use_preset_vocabulary: false
 秋天	qiu tian	120348
 种	Gdung	200000
 种	zhong	200000
-种树	Gdung Gheo	123428
+种树	Gdung Ghe	123428
 种树	Gdung shu	123428
-种树	zhong Gheo	123428
+种树	zhong Ghe	123428
 种树	zhong shu	123428
 种类	Gdung Gli	125285
 种类	Gdung lei	125285
@@ -6729,6 +6815,7 @@ use_preset_vocabulary: false
 秩	Gtet	125000
 秩	zhi	125000
 秩序	Gtet Gxi	126021
+秩序	Gtet Whe	126021
 秩序	Gtet xu	126021
 秩序	zhi Gxi	126021
 秩序	zhi xu	126021
@@ -6752,9 +6839,9 @@ use_preset_vocabulary: false
 稍微	Gsau wei	121231
 稍微	shao Gwi	121231
 稍微	shao wei	121231
-税	Gheo	200000
+税	Ghe	200000
 税	shui	200000
-稚	Gteo	120000
+稚	Gte	120000
 稚	zhi	120000
 稠	Gteu	103696
 稠	chou	103696
@@ -6797,7 +6884,7 @@ use_preset_vocabulary: false
 窖	jiao	120000
 窗	Gcong	125000
 窗	chuang	125000
-窘	Gzeon	120000
+窘	Gzen	120000
 窘	jiong	120000
 窜	Gcon	170000
 窜	cuan	170000
@@ -6809,7 +6896,8 @@ use_preset_vocabulary: false
 窥	Gkui	100676
 立	Glit	175000
 立	li	175000
-竖	Gheo	100000
+竖	Ghe	100000
+竖	Gsu	100000
 竖	shu	100000
 站	Gzan	125000
 站	zhan	125000
@@ -6907,16 +6995,20 @@ use_preset_vocabulary: false
 筒	tong	120000
 答	Gdot	145000
 答	da	145000
+答应	Gdot Gngiên	100000
+答应	Gdot ying	100000
+答应	da Gngiên	100000
+答应	da ying	100000
 策	Gcêt	120000
 策	ce	120000
 筛	Gsai	120000
 筛	shai	120000
 筝	Gzên	109332
 筝	zheng	109332
-筠	Geon	100000
+筠	Gen	100000
 筠	yun	100000
-筠阳	Geon Gyong	100000
-筠阳	Geon yang	100000
+筠阳	Gen Gyong	100000
+筠阳	Gen yang	100000
 筠阳	yun Gyong	100000
 筠阳	yun yang	100000
 筵	Gyên	90000
@@ -7010,6 +7102,9 @@ use_preset_vocabulary: false
 籍	Gqit	100000
 籍	ji	100000
 米	Gmi	145000
+米汤	Gmi Gtong	100000
+米汤	Gmi tang	100000
+米汤	mi tang	100000
 籴	Gtia	77211
 籴	di	77211
 类	Gli	200000
@@ -7102,6 +7197,9 @@ use_preset_vocabulary: false
 纂	Gcuon	140000
 纂	zuan	140000
 纠	Gjiu	120000
+纠缠	Gjiu Gtên	100000
+纠缠	Gjiu chan	100000
+纠缠	jiu chan	100000
 红	Gfung	140000
 红	hong	140000
 纣	Gdeu	90000
@@ -7119,29 +7217,29 @@ use_preset_vocabulary: false
 纫	ren	107717
 纬	Gwi	120000
 纬	wei	120000
-纯	Gceon	146000
-纯	Gheon	146000
-纯	Gteon	146000
+纯	Gcen	146000
+纯	Ghen	146000
+纯	Gten	146000
 纯	chun	146000
-纯净水	Gceon Gqin Gheo	124984
-纯净水	Gceon Gqin shui	124984
-纯净水	Gceon jing Gheo	124984
-纯净水	Gceon jing shui	124984
-纯净水	chun Gqin Gheo	124984
+纯净水	Gcen Gqin Ghe	124984
+纯净水	Gcen Gqin shui	124984
+纯净水	Gcen jing Ghe	124984
+纯净水	Gcen jing shui	124984
+纯净水	chun Gqin Ghe	124984
 纯净水	chun Gqin shui	124984
-纯净水	chun jing Gheo	124984
+纯净水	chun jing Ghe	124984
 纯净水	chun jing shui	124984
-纯牛奶	Gheon Gyiu Glai	129852
-纯牛奶	Gheon Gyiu nai	129852
-纯牛奶	Gheon Wngiêu Glai	129852
-纯牛奶	Gheon niu Glai	129852
-纯牛奶	Gheon niu nai	129852
+纯牛奶	Ghen Gyiu Glai	129852
+纯牛奶	Ghen Gyiu nai	129852
+纯牛奶	Ghen Wngiêu Glai	129852
+纯牛奶	Ghen niu Glai	129852
+纯牛奶	Ghen niu nai	129852
 纯牛奶	chun Gyiu Glai	129852
 纯牛奶	chun Gyiu nai	129852
 纯牛奶	chun niu Glai	129852
 纯牛奶	chun niu nai	129852
-纯粹	Gteon Gcuei	125976
-纯粹	Gteon cui	125976
+纯粹	Gten Gcuei	125976
+纯粹	Gten cui	125976
 纯粹	chun Gcuei	125976
 纯粹	chun cui	125976
 纱	Gsa	120000
@@ -7157,7 +7255,7 @@ use_preset_vocabulary: false
 纵横	zong Gwang	124007
 纵横	zong heng	124007
 纷	Gfen	145000
-纸	Gdeo	120000
+纸	Gde	120000
 纸	zhi	120000
 纹	Gwun	120000
 纹	wen	120000
@@ -7371,13 +7469,13 @@ use_preset_vocabulary: false
 罪	Gcei	120000
 罪	Gji	120000
 罪	zui	120000
-置	Gdeo	200000
+置	Gde	200000
 置	zhi	200000
-署	Gheo	100000
+署	Ghe	100000
 署	shu	100000
-署名	Gheo Gmiang	126336
-署名	Gheo Wmin	126336
-署名	Gheo ming	126336
+署名	Ghe Gmiang	126336
+署名	Ghe Wmin	126336
+署名	Ghe ming	126336
 署名	shu Gmiang	126336
 署名	shu ming	126336
 羊	Gyong	120000
@@ -7411,7 +7509,7 @@ use_preset_vocabulary: false
 羞	Gxiu	145000
 羡	Gxiên	102922
 羡	xian	102922
-群	Gceon	200000
+群	Gcen	200000
 群	qun	200000
 羹	Ggang	120000
 羹	Ggiên	120000
@@ -7420,6 +7518,8 @@ use_preset_vocabulary: false
 羽	yu	120000
 翁	Gwung	120000
 翁	weng	120000
+翅	Gse	120000
+翅	chi	120000
 翠	Gcuei	120000
 翠	cui	120000
 翡	Gfi	75074
@@ -7505,7 +7605,7 @@ use_preset_vocabulary: false
 耳	er	120000
 耶	Gyê	90000
 耶	ye	90000
-耻	Gteo	120000
+耻	Gte	120000
 耻	chi	120000
 耽	Gdan	145000
 耿	Ggiên	170000
@@ -7563,7 +7663,7 @@ use_preset_vocabulary: false
 肠	Gtong	120000
 肠	chang	120000
 股	Ggu	100000
-肢	Gdeo	120000
+肢	Gde	120000
 肢	zhi	120000
 肤	Gfu	107042
 肥	Gfi	145000
@@ -7654,7 +7754,7 @@ use_preset_vocabulary: false
 胸脯	xiong pu	128920
 能	Glên	200000
 能	neng	200000
-脂	Gdeo	120000
+脂	Gde	120000
 脂	zhi	120000
 脆	Gcei	120000
 脆	cui	120000
@@ -7777,9 +7877,9 @@ use_preset_vocabulary: false
 自缢	zi yi	124323
 臭	Gteu	125000
 臭	chou	125000
-至	Gdeo	125000
+至	Gde	125000
 至	zhi	125000
-致	Gdeo	175000
+致	Gde	175000
 致	zhi	175000
 臻	Gden	90000
 臻	zhen	90000
@@ -7807,11 +7907,11 @@ use_preset_vocabulary: false
 舍弃	she qi	126258
 舐	Gsê	120000
 舐	shi	120000
-舒	Gheo	125000
+舒	Ghe	125000
 舒	shu	125000
 舔	Gtiên	120000
 舔	tian	120000
-舜	Gheon	77305
+舜	Ghen	77305
 舜	shun	77305
 舞	Gwu	200000
 舟	Gdeu	120000
@@ -7864,7 +7964,7 @@ use_preset_vocabulary: false
 芒	Gmong	120000
 芒	mang	120000
 芙	Gfu	120000
-芝	Gdeo	120000
+芝	Gde	120000
 芝	zhi	120000
 芥	Ggai	145000
 芥	jie	145000
@@ -7948,7 +8048,7 @@ use_preset_vocabulary: false
 荒	Gfong	120000
 荒	huang	120000
 荔	Gli	145000
-荔枝	Gli Gdeo	128000
+荔枝	Gli Gde	128000
 荔枝	Gli zhi	128000
 荔枝	li zhi	128000
 荞	Gxiêu	90000
@@ -7958,7 +8058,7 @@ use_preset_vocabulary: false
 荡	dang	127299
 荣	Gyung	100000
 荣	rong	100000
-荤	Gfeon	120000
+荤	Gfen	120000
 荤	hun	120000
 荫	Gyin	125648
 药	Gyok	120000
@@ -7990,7 +8090,7 @@ use_preset_vocabulary: false
 莽	Gmang	125000
 菊	Gjiuk	120000
 菊	ju	120000
-菌	Gzeon	100933
+菌	Gzen	100933
 菌	jun	100933
 菖	Gtong	90000
 菖	chang	90000
@@ -8050,7 +8150,7 @@ use_preset_vocabulary: false
 落雪	Glok xue	100000
 落雪	luo Gxiêt	100000
 落雪	luo xue	100000
-著	Gzeo	100000
+著	Gze	100000
 著	zhu	100000
 葚	Gsen	74116
 葚	ren	74116
@@ -8141,9 +8241,9 @@ use_preset_vocabulary: false
 薛	Gxiêt	120000
 薛	xue	120000
 薪	Gxin	200000
-薯	Gheo	100000
+薯	Ghe	100000
 薯	shu	100000
-薰	Gheon	73178
+薰	Ghen	73178
 薰	xun	73178
 藉	Gqit	120000
 藉	ji	120000
@@ -8151,9 +8251,9 @@ use_preset_vocabulary: false
 藏	cang	145000
 藐	Gmau	120000
 藐	miao	120000
-藐视	Gmau Gseo	121556
+藐视	Gmau Gse	121556
 藐视	Gmau shi	121556
-藐视	miao Gseo	121556
+藐视	miao Gse	121556
 藐视	miao shi	121556
 藓	Gxiên	75838
 藓	xian	75838
@@ -8178,7 +8278,7 @@ use_preset_vocabulary: false
 虑	lv	125000
 虔	Gxiên	90000
 虔	qian	90000
-虚	Gheo	120000
+虚	Ghe	120000
 虚	xu	120000
 虞	Geo	72855
 虞	yu	72855
@@ -8220,7 +8320,7 @@ use_preset_vocabulary: false
 蚤	Gzau	120000
 蚤	Gzou	120000
 蚤	zao	120000
-蛀	Gzeo	125000
+蛀	Gze	125000
 蛀	zhu	125000
 蛆	Gqi	90000
 蛆	qu	90000
@@ -8235,7 +8335,7 @@ use_preset_vocabulary: false
 蛋黄派	dan huang Gpai	121614
 蛋黄派	dan huang pai	121614
 蛙	Gwa	120000
-蛛	Gzeo	100000
+蛛	Gze	100000
 蛛	zhu	100000
 蛤	Ghot	100000
 蛤	ha	100000
@@ -8262,11 +8362,11 @@ use_preset_vocabulary: false
 蜕皮	tui Gpi	127045
 蜕皮	tui pi	127045
 蜗	Gwo	109665
-蜘	Gdeo	101174
+蜘	Gde	101174
 蜘	zhi	101174
-蜘蛛	Gdeo Gzeo	122761
-蜘蛛	Gdeo zhu	122761
-蜘蛛	zhi Gzeo	122761
+蜘蛛	Gde Gze	122761
+蜘蛛	Gde zhu	122761
+蜘蛛	zhi Gze	122761
 蜘蛛	zhi zhu	122761
 蜜	Gmit	120000
 蜜	mi	120000
@@ -8314,7 +8414,7 @@ use_preset_vocabulary: false
 蟒	mang	90000
 蟹	Ghai	120000
 蟹	xie	120000
-蠢	Gceon	120000
+蠢	Gcen	120000
 蠢	chun	120000
 血	Gxyuot	170000
 血	xue	170000
@@ -8403,7 +8503,7 @@ use_preset_vocabulary: false
 装憨	zhuang han	100000
 裕	Geo	120000
 裕	yu	120000
-裙	Gceon	120000
+裙	Gcen	120000
 裙	qun	120000
 裤	Gku	120000
 裳	Gsong	120000
@@ -8444,7 +8544,7 @@ use_preset_vocabulary: false
 规	Ggui	145000
 觅	Gmit	100742
 觅	mi	100742
-视	Gseo	145000
+视	Gse	145000
 视	shi	145000
 览	Glan	120000
 觉	Ggau	120000
@@ -8470,7 +8570,7 @@ use_preset_vocabulary: false
 誉	yu	120000
 誊	Gtên	120000
 誊	teng	120000
-誓	Gseo	120000
+誓	Gse	120000
 誓	shi	120000
 警	Gjin	120000
 警	jing	120000
@@ -8498,7 +8598,7 @@ use_preset_vocabulary: false
 讨饭	tao fan	122280
 让	Gyong	100000
 让	rang	100000
-训	Gheon	120000
+训	Ghen	120000
 训	xun	120000
 议	Gyi	100000
 讯	Gxin	100000
@@ -8509,123 +8609,152 @@ use_preset_vocabulary: false
 讳	Gfi	108601
 讳	hui	108601
 许	Gha	200000
+许	Ghe	200000
 许	xu	200000
 许个	Gha Ggo	125031
 许个	Gha ge	125031
+许个	Ghe Ggo	125031
 许个	xu Ggo	125031
 许个	xu ge	125031
 许些	Gha Gxiê	200000
 许些	Gha xie	200000
+许些	Ghe Gxiê	200000
 许些	xu Gxiê	200000
 许些	xu xie	200000
 许位	Gha Gwi	1919
 许位	Gha wei	1919
+许位	Ghe Gwi	1919
 许位	xu Gwi	1919
 许位	xu wei	1919
 许双	Gha Gsong	387
 许双	Gha shuang	387
+许双	Ghe Gsong	387
 许双	xu Gsong	387
 许双	xu shuang	387
 许只	Gha Gdak	200000
 许只	Gha zhi	200000
+许只	Ghe Gdak	200000
 许只	xu Gdak	200000
 许只	xu zhi	200000
 许场	Gha Gtong	364
 许场	Gha chang	364
+许场	Ghe Gtong	364
 许场	xu Gtong	364
 许场	xu chang	364
 许大	Gha Ghai	395
 许大	Gha da	395
+许大	Ghe Ghai	395
 许大	xu Ghai	395
 许大	xu da	395
 许就	Gha Gqiu	1
 许就	Gha jiu	1
+许就	Ghe Gqiu	1
 许就	xu Gqiu	1
 许就	xu jiu	1
 许幅	Gha Gfuk	125
 许幅	Gha fu	125
+许幅	Ghe Gfuk	125
 许幅	xu Gfuk	125
 许幅	xu fu	125
 许年	Gha Gyên	657
 许年	Gha nian	657
+许年	Ghe Gyên	657
 许年	xu Gyên	657
 许年	xu nian	657
 许日	Gha Gyit	754
 许日	Gha Wlet	754
 许日	Gha ri	754
+许日	Ghe Gyit	754
+许日	Ghe Wlet	754
 许日	xu Gyit	754
 许日	xu ri	754
-许时	Gha Gseo	4465
+许时	Gha Gse	4465
 许时	Gha shi	4465
-许时	xu Gseo	4465
+许时	Ghe Gse	4465
+许时	xu Gse	4465
 许时	xu shi	4465
-许是	Gha Gseo	135620
+许是	Gha Gse	135620
 许是	Gha shi	135620
-许是	xu Gseo	135620
+许是	Ghe Gse	135620
+许是	xu Gse	135620
 许是	xu shi	135620
 许晚	Gha Gwan	183
+许晚	Ghe Gwan	183
 许晚	xu Gwan	183
 许晚	xu wan	183
 许末	Gha Gmêt	1100
 许末	Gha mo	1100
+许末	Ghe Gmêt	1100
 许末	xu Gmêt	1100
 许末	xu mo	1100
 许条	Gha Gtiêu	891
 许条	Gha tiao	891
+许条	Ghe Gtiêu	891
 许条	xu Gtiêu	891
 许条	xu tiao	891
 许栋	Gha Gdung	13
 许栋	Gha dong	13
+许栋	Ghe Gdung	13
 许栋	xu Gdung	13
 许栋	xu dong	13
 许样	Gha Gyong	150000
 许样	Gha yang	150000
+许样	Ghe Gyong	150000
 许样	xu Gyong	150000
 许样	xu yang	150000
 许根	Gha Ggiên	213
 许根	Gha gen	213
+许根	Ghe Ggiên	213
 许根	xu Ggiên	213
 许根	xu gen	213
 许次	Gha Gcu	644
 许次	Gha ci	644
+许次	Ghe Gcu	644
 许次	xu Gcu	644
 许次	xu ci	644
 许段	Gha Gton	382
 许段	Gha duan	382
+许段	Ghe Gton	382
 许段	xu Gton	382
 许段	xu duan	382
 许种	Gha Gdung	200000
 许种	Gha zhong	200000
+许种	Ghe Gdung	200000
 许种	xu Gdung	200000
 许种	xu zhong	200000
 许般	Gha Gbên	203
 许般	Gha ban	203
+许般	Ghe Gbên	203
 许般	xu Gbên	203
 许般	xu ban	203
 许边	Gha Gbiên	100000
 许边	Gha bian	100000
+许边	Ghe Gbiên	100000
 许边	xu Gbiên	100000
 许边	xu bian	100000
 许里	Gha Gli	125000
+许里	Ghe Gli	125000
 许里	xu Gli	125000
 许里	xu li	125000
 许阵子	Gha Gten Gzu	74
 许阵子	Gha Gten zi	74
 许阵子	Gha zhen Gzu	74
 许阵子	Gha zhen zi	74
+许阵子	Ghe Gten Gzu	74
 许阵子	xu Gten Gzu	74
 许阵子	xu Gten zi	74
 许阵子	xu zhen Gzu	74
 许阵子	xu zhen zi	74
 许马	Gha Gma	230
+许马	Ghe Gma	230
 许马	xu Gma	230
 许马	xu ma	230
 讹	Gngo	120000
 讹	e	120000
-论	Gleon	120000
+论	Glen	120000
 论	lun	120000
-论语	Gleon Geo	127345
-论语	Gleon yu	127345
+论语	Glen Geo	127345
+论语	Glen yu	127345
 论语	lun Geo	127345
 论语	lun yu	127345
 讼	Gsung	131654
@@ -8664,13 +8793,13 @@ use_preset_vocabulary: false
 诏	zhao	77141
 译	Gyit	125000
 译	yi	125000
-试	Gseo	200000
+试	Gse	200000
 试	shi	200000
-诗	Gseo	120000
+诗	Gse	120000
 诗	shi	120000
 诚	Gten	120000
 诚	cheng	120000
-诛	Gzeo	125000
+诛	Gze	125000
 诛	zhu	125000
 话	Gfa	128236
 话	Gwa	128913
@@ -8697,6 +8826,10 @@ use_preset_vocabulary: false
 误	Gwu	160000
 诱	Gyiu	100343
 诱	you	100343
+诱惑	Gyiu Gfêt	100000
+诱惑	Gyiu huo	100000
+诱惑	you Gfêt	100000
+诱惑	you huo	100000
 说	Gsot	200000
 说	shuo	200000
 说话	Gsot Gwa	123472
@@ -8708,12 +8841,12 @@ use_preset_vocabulary: false
 请	Gqiang	120000
 请	Gqin	120000
 请	qing	120000
-诸	Gzeo	125000
+诸	Gze	125000
 诸	zhu	125000
-诸葛亮	Gzeo Ggot Gliong	128712
-诸葛亮	Gzeo Ggot liang	128712
-诸葛亮	Gzeo ge Gliong	128712
-诸葛亮	Gzeo ge liang	128712
+诸葛亮	Gze Ggot Gliong	128712
+诸葛亮	Gze Ggot liang	128712
+诸葛亮	Gze ge Gliong	128712
+诸葛亮	Gze ge liang	128712
 诸葛亮	zhu Ggot Gliong	128712
 诸葛亮	zhu Ggot liang	128712
 诸葛亮	zhu ge Gliong	128712
@@ -8722,6 +8855,10 @@ use_preset_vocabulary: false
 诺	nuo	104414
 读	Gtuk	200000
 读	du	200000
+读书	Gtuk Ghe	100000
+读书	Gtuk shu	100000
+读书	du Ghe	100000
+读书	du shu	100000
 课	Gko	120000
 课	ke	120000
 谁	Ghoi	14429
@@ -8736,6 +8873,10 @@ use_preset_vocabulary: false
 调和	Gtiêu he	126350
 调和	tiao Gfo	126350
 调和	tiao he	126350
+调头	Gtiêu Ghêu	100000
+调头	Gtiêu tou	100000
+调头	diao Ghêu	100000
+调头	diao tou	100000
 调查	Gtiêu Gca	128628
 调查	Gtiêu cha	128628
 调查	diao Gca	128628
@@ -8972,7 +9113,7 @@ use_preset_vocabulary: false
 趣	qu	120000
 足	Gjiuk	180000
 足	zu	180000
-趾	Gdeo	104564
+趾	Gde	104564
 趾	zhi	104564
 跃	Gyok	107988
 跃	yue	107988
@@ -8986,7 +9127,7 @@ use_preset_vocabulary: false
 跛足	Gbo Gjiuk	120136
 跛足	Gbo zu	120136
 跛足	bo zu	120136
-距	Gceo	120000
+距	Gce	120000
 距	ju	120000
 跟	Ggiên	200000
 跟	gen	200000
@@ -9078,10 +9219,10 @@ use_preset_vocabulary: false
 转眼	Gjyuon yan	122175
 转眼	zhuan Gngan	122175
 转眼	zhuan yan	122175
-轮	Gleon	150000
+轮	Glen	150000
 轮	Glin	150000
 轮	lun	150000
-轮流	Gleon Gliu	122228
+轮流	Glen Gliu	122228
 轮流	lun Gliu	122228
 轮流	lun liu	122228
 轮盘子	Glin Gpên Gzu	126626
@@ -9150,10 +9291,10 @@ use_preset_vocabulary: false
 辎重	zi zhong	120056
 辑	Gqit	140000
 辑	ji	140000
-输	Gheo	180000
+输	Ghe	180000
 输	shu	180000
-输赢	Gheo Gyang	122211
-输赢	Gheo ying	122211
+输赢	Ghe Gyang	122211
+输赢	Ghe ying	122211
 输赢	shu Gyang	122211
 输赢	shu ying	122211
 辕	Gyuon	90000
@@ -9200,11 +9341,11 @@ use_preset_vocabulary: false
 迈	Gmai	120000
 迎	Gyin	100000
 迎	ying	100000
-运	Geon	135000
+运	Gen	135000
 运	yun	135000
-运输	Geon Gheo	127955
-运输	Geon shu	127955
-运输	yun Gheo	127955
+运输	Gen Ghe	127955
+运输	Gen shu	127955
+运输	yun Ghe	127955
 运输	yun shu	127955
 近	Gxin	145000
 近	jin	145000
@@ -9224,6 +9365,8 @@ use_preset_vocabulary: false
 还钱	Gwan qian	127126
 还钱	huan Gqiên	127126
 还钱	huan qian	127126
+这	Gze	200000
+这	zhe	200000
 进	Gjin	150000
 远	Gyuon	200000
 远	yuan	200000
@@ -9240,10 +9383,10 @@ use_preset_vocabulary: false
 连累	lian Glei	129011
 连累	lian Gloi	129723
 连累	lian lei	129723
-迟	Gteo	120000
+迟	Gte	120000
 迟	chi	120000
-迟钝	Gteo Gten	126554
-迟钝	Gteo dun	126554
+迟钝	Gte Gten	126554
+迟钝	Gte dun	126554
 迟钝	chi Gten	126554
 迟钝	chi dun	126554
 迥	Gjiung	71216
@@ -9259,7 +9402,7 @@ use_preset_vocabulary: false
 迷	Gmi	145000
 迹	Gjit	120000
 迹	ji	120000
-追	Gzeo	145000
+追	Gze	145000
 追	zhui	145000
 退	Gtei	200000
 退	tui	200000
@@ -9302,9 +9445,9 @@ use_preset_vocabulary: false
 逗	dou	105279
 通	Gtung	195000
 通	tong	195000
-通书	Gtung Gheo	100000
+通书	Gtung Ghe	100000
 通书	Gtung shu	100000
-通书	tong Gheo	100000
+通书	tong Ghe	100000
 通书	tong shu	100000
 逛	Glong	69251
 逛	guang	69251
@@ -9312,7 +9455,7 @@ use_preset_vocabulary: false
 逛街	Glong jie	124379
 逛街	guang Ggai	124379
 逛街	guang jie	124379
-逝	Gseo	102514
+逝	Gse	102514
 逝	shi	102514
 逞	Gten	108731
 逞	cheng	108731
@@ -9377,7 +9520,7 @@ use_preset_vocabulary: false
 遭	zao	120000
 遮	Gda	120000
 遮	zhe	120000
-遵	Gzueon	120000
+遵	Gzuen	120000
 遵	zun	120000
 避	Gpi	120000
 避	bi	120000
@@ -9386,16 +9529,118 @@ use_preset_vocabulary: false
 邓	Gtang	120000
 邓	Gtên	120000
 邓	deng	120000
-那	Gha	200000
-那	Ghai	200000
+那	Gla	200000
 那	na	200000
-那个	Ghai Ggo	126673
-那个	Ghai ge	126673
+那个	Gla Ggo	126673
+那个	Gla ge	126673
 那个	na Ggo	126673
 那个	na ge	126673
-那里	Gha Gli	121659
+那些	Gla Gxiê	100000
+那些	Gla xie	100000
+那些	na Gxiê	100000
+那些	na xie	100000
+那位	Gla Gwi	100000
+那位	Gla wei	100000
+那位	na Gwi	100000
+那位	na wei	100000
+那双	Gla Gsong	100000
+那双	Gla shuang	100000
+那双	na Gsong	100000
+那双	na shuang	100000
+那场	Gla Gtong	100000
+那场	Gla chang	100000
+那场	na Gtong	100000
+那场	na chang	100000
+那大	Gla Gtai	100000
+那大	Gla da	100000
+那大	na Gtai	100000
+那大	na da	100000
+那天	Gla Gtiên	100000
+那天	Gla tian	100000
+那天	na Gtiên	100000
+那天	na tian	100000
+那就	Gla Gqiu	100000
+那就	Gla jiu	100000
+那就	na Gqiu	100000
+那就	na jiu	100000
+那幅	Gla Gfuk	100000
+那幅	Gla fu	100000
+那幅	na Gfuk	100000
+那幅	na fu	100000
+那年	Gla Gyên	100000
+那年	Gla nian	100000
+那年	na Gyên	100000
+那年	na nian	100000
+那日	Gla Glet	100000
+那日	Gla Wyit	100000
+那日	Gla ri	100000
+那日	na Glet	100000
+那日	na ri	100000
+那时	Gla Gse	100000
+那时	Gla shi	100000
+那时	na Gse	100000
+那时	na shi	100000
+那是	Gla Gse	100000
+那是	Gla shi	100000
+那是	na Gse	100000
+那是	na shi	100000
+那晚	Gla Gwan	100000
+那晚	na Gwan	100000
+那晚	na wan	100000
+那末	Gla Gmêt	100000
+那末	Gla mo	100000
+那末	na Gmêt	100000
+那末	na mo	100000
+那条	Gla Gtiêu	100000
+那条	Gla tiao	100000
+那条	na Gtiêu	100000
+那条	na tiao	100000
+那栋	Gla Gdung	100000
+那栋	Gla dong	100000
+那栋	na Gdung	100000
+那栋	na dong	100000
+那样	Gla Gyong	100000
+那样	Gla yang	100000
+那样	na Gyong	100000
+那样	na yang	100000
+那根	Gla Ggiên	100000
+那根	Gla gen	100000
+那根	na Ggiên	100000
+那根	na gen	100000
+那次	Gla Gcu	100000
+那次	Gla ci	100000
+那次	na Gcu	100000
+那次	na ci	100000
+那段	Gla Gton	100000
+那段	Gla duan	100000
+那段	na Gton	100000
+那段	na duan	100000
+那种	Gla Gdung	100000
+那种	Gla zhong	100000
+那种	na Gdung	100000
+那种	na zhong	100000
+那般	Gla Gbên	100000
+那般	Gla ban	100000
+那般	na Gbên	100000
+那般	na ban	100000
+那边	Gla Gbiên	100000
+那边	Gla bian	100000
+那边	na Gbiên	100000
+那边	na bian	100000
+那里	Gla Gli	121659
 那里	na Gli	121659
 那里	na li	121659
+那阵子	Gla Gten Gzu	100000
+那阵子	Gla Gten zi	100000
+那阵子	Gla zhen Gzu	100000
+那阵子	Gla zhen zi	100000
+那阵子	na Gten Gzu	100000
+那阵子	na Gten zi	100000
+那阵子	na zhen Gzu	100000
+那阵子	na zhen zi	100000
+那马	Gla Gma	100000
+那马	na Gma	100000
+那马	na ma	100000
 邦	Gbong	145000
 邦	bang	145000
 邪	Gxia	155000
@@ -9407,7 +9652,7 @@ use_preset_vocabulary: false
 邹	Gzêu	90000
 邹	zou	90000
 邻	Glin	120000
-郁	Ge	120000
+郁	Geo	120000
 郁	Gyiuk	120000
 郁	yu	120000
 郊	Ggau	120000
@@ -9419,7 +9664,7 @@ use_preset_vocabulary: false
 郑	zheng	120000
 郝	Ghou	74245
 郝	hao	74245
-郡	Gzeon	90000
+郡	Gzen	90000
 郡	jun	90000
 部	Gpu	145000
 部	bu	145000
@@ -9427,9 +9672,9 @@ use_preset_vocabulary: false
 郭	guo	120000
 都	Gdu	200000
 都	dou	200000
-都是	Gdu Gseo	125938
+都是	Gdu Gse	125938
 都是	Gdu shi	125938
-都是	dou Gseo	125938
+都是	dou Gse	125938
 都是	dou shi	125938
 鄂	Gngok	120000
 鄂	e	120000
@@ -9465,13 +9710,13 @@ use_preset_vocabulary: false
 酸	suan	120000
 酿	Gyong	145000
 酿	niang	145000
-醇	Gceon	114921
-醇	Gheon	114921
+醇	Gcen	114921
+醇	Ghen	114921
 醇	chun	114921
-醇厚	Gceon Ghêu	129903
-醇厚	Gceon hou	129903
-醇厚	Gheon Ghêu	122237
-醇厚	Gheon hou	122237
+醇厚	Gcen Ghêu	129903
+醇厚	Gcen hou	129903
+醇厚	Ghen Ghêu	122237
+醇厚	Ghen hou	122237
 醇厚	chun Ghêu	129903
 醇厚	chun hou	129903
 醉	Gji	120000
@@ -9505,6 +9750,10 @@ use_preset_vocabulary: false
 重要	zhong yao	124893
 野	Gya	200000
 野	ye	200000
+野猫	Gya Gmau	100000
+野猫	Gya mao	100000
+野猫	ye Gmau	100000
+野猫	ye mao	100000
 量	Gliong	200000
 量	liang	200000
 量长短	Gliong Gtong Gduon	127289
@@ -9571,7 +9820,7 @@ use_preset_vocabulary: false
 钦差大臣	qin chai Gtai chen	122643
 钦差大臣	qin chai da Gten	122643
 钦差大臣	qin chai da chen	122643
-钧	Gzeon	120000
+钧	Gzen	120000
 钧	jun	120000
 钩	Ggiêu	120000
 钩	gou	120000
@@ -9618,7 +9867,7 @@ use_preset_vocabulary: false
 铲	Gcan	120000
 铲	chan	120000
 银	Gyin	100000
-铸	Gzeo	125000
+铸	Gze	125000
 铸	zhu	125000
 铺	Gpu	120000
 铺设	Gpu Gsêt	120767
@@ -9667,9 +9916,9 @@ use_preset_vocabulary: false
 锡	xi	100000
 锣	Glo	120000
 锣	luo	120000
-锤	Gceo	120000
+锤	Gce	120000
 锤	chui	120000
-锥	Gzeo	145000
+锥	Gze	145000
 锥	zhui	145000
 锦	Gjin	120000
 键	Gjiên	173485
@@ -9720,6 +9969,11 @@ use_preset_vocabulary: false
 长辈	Gdong bei	127579
 长辈	zhang Gpêi	127579
 长辈	zhang bei	127579
+长远	Gtong Gyuon	100000
+长远	Gtong yuan	100000
+长远	Wmang Gyuon	100000
+长远	chang Gyuon	100000
+长远	chang yuan	100000
 閕	Gnga	100000
 閕	xia	100000
 门	Gmin	170000
@@ -9746,10 +10000,10 @@ use_preset_vocabulary: false
 问问题	wen wen ti	126228
 闯	Gtong	120000
 闯	chuang	120000
-闰	Gleon	120000
+闰	Glen	120000
 闰	run	120000
-闰月	Gleon Gyuot	122665
-闰月	Gleon yue	122665
+闰月	Glen Gyuot	122665
+闰月	Glen yue	122665
 闰月	run Gyuot	122665
 闰月	run yue	122665
 闲	Ghan	142000
@@ -9842,9 +10096,9 @@ use_preset_vocabulary: false
 陕	shan	120000
 陡	Gdêu	150000
 陡	dou	150000
-院	Gyon	120000
+院	Gyuon	120000
 院	yuan	120000
-除	Gceo	200000
+除	Gce	200000
 除	chu	200000
 险	Gxiên	120000
 险	xian	120000
@@ -10004,7 +10258,7 @@ use_preset_vocabulary: false
 音调	Gyin Gtiêu	125136
 音调	Gyin diao	125136
 音调	yin diao	125136
-韵	Geon	200000
+韵	Gen	200000
 韵	yun	200000
 韶	Gsêu	70809
 韶	shao	70809
@@ -10021,7 +10275,7 @@ use_preset_vocabulary: false
 顷刻	qing ke	126513
 项	Ghong	170000
 项	xiang	170000
-顺	Gheon	170000
+顺	Ghen	170000
 顺	shun	170000
 须	Gxi	120000
 须	xu	120000
@@ -10204,15 +10458,15 @@ use_preset_vocabulary: false
 驮人	Gho ren	121657
 驮人	tuo Gyin	121657
 驮人	tuo ren	121657
-驯	Gheon	120000
+驯	Ghen	120000
 驯	xun	120000
-驯服	Gheon Gwuk	129390
-驯服	Gheon fu	129390
+驯服	Ghen Gwuk	129390
+驯服	Ghen fu	129390
 驯服	xun Gwuk	129390
 驯服	xun fu	129390
-驰	Gteo	108784
+驰	Gte	108784
 驰	chi	108784
-驱	Gceo	120000
+驱	Gce	120000
 驱	qu	120000
 驳	Gbok	120000
 驳	bo	120000
@@ -10220,9 +10474,9 @@ use_preset_vocabulary: false
 驴	lv	145000
 驶	Gsu	120000
 驶	shi	120000
-驹	Gzeo	120000
+驹	Gze	120000
 驹	ju	120000
-驻	Gzeo	100000
+驻	Gze	100000
 驻	zhu	100000
 驼	Gho	120000
 驼	Gto	120000
@@ -10423,14 +10677,14 @@ use_preset_vocabulary: false
 鼎	Glin	120000
 鼎	ding	120000
 鼓	Ggu	100000
-鼠	Gheo	100000
+鼠	Ghe	100000
 鼠	shu	100000
 鼻	Gpit	120000
 鼻	bi	120000
 鼾	Ghon	90000
 鼾	han	90000
 齐	Gqi	150000
-齿	Gteo	120000
+齿	Gte	120000
 齿	chi	120000
 龙	Glung	120000
 龙	long	120000

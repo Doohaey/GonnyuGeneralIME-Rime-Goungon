@@ -1,7 +1,7 @@
 schema:
   schema_id: gannyu_goungon_new_rel_special_gan_nowenbai
   name: goungon
-  version: "1.4.1"
+  version: "1.4.3"
 translator:
   dictionary: gannyu_goungon_new_rel
   prism: gannyu_goungon_new_rel_special_gan_nowenbai
@@ -27,14 +27,12 @@ speller:
     - derive/^Gbên$/Fben/
     - derive/^Gbêt$/Fbeet/
     - derive/^Gbêt$/Fbet/
+    - derive/^Gce$/Fcer/
+    - derive/^Gce$/Fcir/
     - derive/^Gcei$/Fceri/
     - derive/^Gcei$/Fciri/
     - derive/^Gcen$/Fcern/
     - derive/^Gcen$/Fcirn/
-    - derive/^Gceo$/Fcero/
-    - derive/^Gceo$/Fciro/
-    - derive/^Gceon$/Fceron/
-    - derive/^Gceon$/Fciron/
     - derive/^Gcet$/Fcert/
     - derive/^Gcet$/Fcirt/
     - derive/^Gcuei$/Fcueri/
@@ -55,10 +53,6 @@ speller:
     - derive/^Gdei$/Fdiri/
     - derive/^Gden$/Fdern/
     - derive/^Gden$/Fdirn/
-    - derive/^Gdeo$/Fdero/
-    - derive/^Gdeo$/Fdiro/
-    - derive/^Gdeon$/Fderon/
-    - derive/^Gdeon$/Fdiron/
     - derive/^Gdet$/Fdert/
     - derive/^Gdet$/Fdirt/
     - derive/^Gdeu$/Fderu/
@@ -79,20 +73,14 @@ speller:
     - derive/^Gdêt$/Fdet/
     - derive/^Gdêu$/Fdeeu/
     - derive/^Gdêu$/Fdeu/
-    - derive/^Ge$/Fer/
-    - derive/^Ge$/Fir/
     - derive/^Gen$/Fern/
     - derive/^Gen$/Firn/
     - derive/^Geo$/Fero/
     - derive/^Geo$/Firo/
-    - derive/^Geon$/Feron/
-    - derive/^Geon$/Firon/
     - derive/^Get$/Fert/
     - derive/^Get$/Firt/
     - derive/^Gfen$/Ffern/
     - derive/^Gfen$/Ffirn/
-    - derive/^Gfeon$/Fferon/
-    - derive/^Gfeon$/Ffiron/
     - derive/^Gfet$/Ffert/
     - derive/^Gfet$/Ffirt/
     - derive/^Gfêi$/Ffeei/
@@ -123,10 +111,8 @@ speller:
     - derive/^Ggêi$/Fgei/
     - derive/^Ghe$/Fher/
     - derive/^Ghe$/Fhir/
-    - derive/^Gheo$/Fhero/
-    - derive/^Gheo$/Fhiro/
-    - derive/^Gheon$/Fheron/
-    - derive/^Gheon$/Fhiron/
+    - derive/^Ghen$/Fhern/
+    - derive/^Ghen$/Fhirn/
     - derive/^Ghet$/Fhert/
     - derive/^Ghet$/Fhirt/
     - derive/^Ghiê$/Fhie/
@@ -165,8 +151,6 @@ speller:
     - derive/^Glei$/Fliri/
     - derive/^Glen$/Flern/
     - derive/^Glen$/Flirn/
-    - derive/^Gleon$/Fleron/
-    - derive/^Gleon$/Fliron/
     - derive/^Glet$/Flert/
     - derive/^Glet$/Flirt/
     - derive/^Gliên$/Flieen/
@@ -229,12 +213,12 @@ speller:
     - derive/^Gqiêt$/Fqiet/
     - derive/^Gqiêu$/Fqieeu/
     - derive/^Gqiêu$/Fqieu/
+    - derive/^Gse$/Fser/
+    - derive/^Gse$/Fsir/
     - derive/^Gsei$/Fseri/
     - derive/^Gsei$/Fsiri/
     - derive/^Gsen$/Fsern/
     - derive/^Gsen$/Fsirn/
-    - derive/^Gseo$/Fsero/
-    - derive/^Gseo$/Fsiro/
     - derive/^Gset$/Fsert/
     - derive/^Gset$/Fsirt/
     - derive/^Gseu$/Fseru/
@@ -251,14 +235,12 @@ speller:
     - derive/^Gsêt$/Fset/
     - derive/^Gsêu$/Fseeu/
     - derive/^Gsêu$/Fseu/
+    - derive/^Gte$/Fter/
+    - derive/^Gte$/Ftir/
     - derive/^Gtei$/Fteri/
     - derive/^Gtei$/Ftiri/
     - derive/^Gten$/Ftern/
     - derive/^Gten$/Ftirn/
-    - derive/^Gteo$/Ftero/
-    - derive/^Gteo$/Ftiro/
-    - derive/^Gteon$/Fteron/
-    - derive/^Gteon$/Ftiron/
     - derive/^Gtet$/Ftert/
     - derive/^Gtet$/Ftirt/
     - derive/^Gteu$/Fteru/
@@ -277,8 +259,6 @@ speller:
     - derive/^Gtêt$/Ftet/
     - derive/^Gtêu$/Fteeu/
     - derive/^Gtêu$/Fteu/
-    - derive/^Gweon$/Fweron/
-    - derive/^Gweon$/Fwiron/
     - derive/^Gwêi$/Fweei/
     - derive/^Gwêi$/Fwei/
     - derive/^Gwên$/Fween/
@@ -307,16 +287,12 @@ speller:
     - derive/^Gzei$/Fziri/
     - derive/^Gzen$/Fzern/
     - derive/^Gzen$/Fzirn/
-    - derive/^Gzeo$/Fzero/
-    - derive/^Gzeo$/Fziro/
-    - derive/^Gzeon$/Fzeron/
-    - derive/^Gzeon$/Fziron/
     - derive/^Gzet$/Fzert/
     - derive/^Gzet$/Fzirt/
     - derive/^Gzuei$/Fzueri/
     - derive/^Gzuei$/Fzuiri/
-    - derive/^Gzueon$/Fzueron/
-    - derive/^Gzueon$/Fzuiron/
+    - derive/^Gzuen$/Fzuern/
+    - derive/^Gzuen$/Fzuirn/
     - derive/^Gzên$/Fzeen/
     - derive/^Gzên$/Fzen/
     - derive/^Gzêt$/Fzeet/
